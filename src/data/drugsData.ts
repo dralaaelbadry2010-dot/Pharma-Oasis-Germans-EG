@@ -11497,8 +11497,1123 @@ export const INITIAL_DRUGS: Drug[] = [
       'Broader gram-negative coverage than first-generation cephalosporins (cefazolin) due to increased beta-lactamase stability, but still lacks coverage for Pseudomonas, enterococci, or MRSA',
       'A reasonable alternative to doxycycline for early Lyme disease, particularly in young children or pregnant patients where tetracyclines are contraindicated'
     ]
-  }
-];
+  },
+  {
+    id: 'liraglutide',
+    genericName: 'Liraglutide',
+    genericNameAr: 'ليراجلوتايد',
+    brandNames: ['Victoza', 'Saxenda', 'فيكتوزا', 'ساكسيندا'],
+    drugClass: 'GLP-1 Receptor Agonist',
+    drugClassAr: 'محفز مستقبلات GLP-1',
+    category: 'Rx',
+    route: ['Subcutaneous (يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-01',
+    targetSpecialties: ['internal_medicine', 'cardiology', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'يعطى يومياً بعكس سيماجلوتايد الأسبوعي؛ خطر تداخل كبير في العد والجرعة بين الدوائين',
+      'فائدة قلبية وعائية مثبتة (LEADER trial) في مرضى السكري عالي الخطورة',
+      'يبطئ إفراغ المعدة؛ يراعى عند التخدير والصيام قبل الجراحة'
+    ],
+    indications: [
+      {
+        indication: 'Type 2 Diabetes Mellitus',
+        indicationAr: 'السكري من النوع الثاني',
+        adultDose: 'Initiate 0.6 mg SC once daily for 1 week, then increase to 1.2 mg daily; may increase to 1.8 mg daily if needed.',
+        adultDoseAr: 'البدء بـ 0.6 مجم تحت الجلد يومياً لمدة أسبوع، ثم رفع الجرعة إلى 1.2 مجم يومياً، ويمكن الزيادة إلى 1.8 مجم يومياً عند الحاجة.',
+        route: 'Subcutaneous'
+      },
+      {
+        indication: 'Chronic Weight Management (Saxenda)',
+        indicationAr: 'إدارة الوزن الزائد المزمن',
+        adultDose: 'Titrate weekly from 0.6 mg to a maintenance dose of 3.0 mg SC once daily.',
+        adultDoseAr: 'التدرج أسبوعياً من 0.6 مجم حتى جرعة المداومة 3.0 مجم تحت الجلد يومياً.',
+        route: 'Subcutaneous'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'يستخدم بحذر مع مراقبة وظائف الكلى خاصة عند الجفاف أو القيء المستمر.',
+      crclBelow10: 'بيانات محدودة جداً؛ يفضل تجنب الاستخدام في القصور الكلوي الشديد غير المدروس جيداً.',
+      hemodialysis: 'لا توجد بيانات كافية؛ يستخدم بحذر شديد مع مراقبة سريرية حثيثة.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في القصور الكبدي الخفيف إلى المتوسط؛ بيانات محدودة في القصور الشديد.',
+    contraindications: [
+      'تاريخ شخصي أو عائلي لسرطان الغدة الدرقية النخاعي (MTC)',
+      'متلازمة الأورام الغدية الصماوية المتعددة النوع 2 (MEN 2)',
+      'فرط الحساسية المعروف لليراجلوتايد'
+    ],
+    blackBoxWarning: 'Risk of Thyroid C-Cell Tumors (Medullary Thyroid Carcinoma in rodent studies).',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: خطر أورام الخلايا C الدرقية الملاحظ في الدراسات الحيوانية.',
+    mechanismOfAction: 'Human GLP-1 analog (97% homology) that stimulates glucose-dependent insulin secretion and suppresses glucagon.',
+    mechanismOfActionAr: 'مماثل لهرمون GLP-1 البشري (تطابق 97%) يحفز إفراز الإنسولين المعتمد على الجلوكوز ويثبط الجلوكاجون.',
+    halfLife: '~13 hours',
+    monitoringParameters: [
+      'HbA1c وسكر الدم الصائم',
+      'أعراض التهاب البنكرياس الحاد',
+      'الوزن ومؤشر كتلة الجسم',
+      'فحص الغدة الدرقية سريرياً'
+    ],
+    pregnancyCategory: 'Contraindicated',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: [
+      'لا توجد قيود غذائية صارمة، لكن ينصح بوجبات أصغر لتقليل الغثيان خاصة عند بدء العلاج.'
+    ],
+    adverseEffects: ['غثيان وقيء (شائع جداً عند البدء)', 'إسهال أو إمساك', 'صداع', 'تفاعلات مكان الحقن'],
+    adverseEffectsAr: ['غثيان وقيء (شائع جداً عند البدء)', 'إسهال أو إمساك', 'صداع', 'تفاعلات مكان الحقن'],
+    warnings: ['خطر التهاب البنكرياس الحاد', 'لا يستخدم مع الإنسولين في نفس الحقنة'],
+    warningsAr: ['خطر التهاب البنكرياس الحاد', 'لا يستخدم مع الإنسولين في نفس الحقنة'],
+    pearls: [
+      'يُحقن في أي وقت من اليوم بغض النظر عن الطعام، لكن يفضل نفس التوقيت يومياً.',
+      'عند التحويل بين Victoza وSaxenda يجب الانتباه لاختلاف الجرعة القصوى المستهدفة (1.8 مقابل 3.0 مجم).',
+      'لا يسبب هبوط سكر بمفرده إلا عند الاشتراك مع سلفونيل يوريا أو إنسولين.'
+    ]
+  },
+  {
+    id: 'dapagliflozin',
+    genericName: 'Dapagliflozin',
+    genericNameAr: 'دابا جليفلوزين',
+    brandNames: ['Forxiga', 'Farxiga', 'فورксيجا'],
+    drugClass: 'SGLT2 Inhibitor',
+    drugClassAr: 'مثبط الناقل SGLT2',
+    category: 'Rx',
+    route: ['Oral (مرة يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-02',
+    targetSpecialties: ['internal_medicine', 'cardiology', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'فائدة مثبتة في قصور القلب (HFrEF وHFpEF) وأمراض الكلى المزمنة بصرف النظر عن وجود السكري',
+      'خطر العدوى الفطرية التناسلية وDKA نظيف السكر (euglycemic DKA)',
+      'يوقف مؤقتاً قبل الجراحات الكبرى وفي حالات المرض الحاد (Sick Day Rules)'
+    ],
+    indications: [
+      {
+        indication: 'Type 2 Diabetes Mellitus',
+        indicationAr: 'السكري من النوع الثاني',
+        adultDose: '5 mg PO once daily; may increase to 10 mg once daily.',
+        adultDoseAr: '5 مجم فموياً مرة يومياً؛ يمكن زيادتها إلى 10 مجم مرة يومياً.',
+        route: 'Oral'
+      },
+      {
+        indication: 'Heart Failure (HFrEF/HFpEF)',
+        indicationAr: 'قصور القلب',
+        adultDose: '10 mg PO once daily regardless of diabetes status.',
+        adultDoseAr: '10 مجم فموياً مرة يومياً بصرف النظر عن وجود السكري.',
+        route: 'Oral'
+      },
+      {
+        indication: 'Chronic Kidney Disease',
+        indicationAr: 'مرض الكلى المزمن',
+        adultDose: '10 mg PO once daily to slow CKD progression.',
+        adultDoseAr: '10 مجم فموياً مرة يومياً لإبطاء تقدم مرض الكلى المزمن.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'يستخدم بحذر؛ فعالية خفض السكر تقل مع انخفاض GFR لكن الفائدة الكلوية/القلبية مستمرة حتى GFR أقل.',
+      crclBelow10: 'لا يوصى بالبدء في القصور الكلوي الشديد جداً (GFR أقل من 25 لمعظم الاستطبابات غير الكلوية).',
+      hemodialysis: 'غير مستطب في غسيل الكلى.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في القصور الكبدي الخفيف إلى المتوسط؛ يستخدم بحذر في القصور الشديد.',
+    contraindications: [
+      'غسيل الكلى أو قصور كلوي شديد جداً',
+      'الحماض الكيتوني السكري',
+      'فرط الحساسية المعروف للدواء'
+    ],
+    mechanismOfAction: 'Inhibits sodium-glucose cotransporter-2 (SGLT2) in the proximal renal tubule, reducing glucose reabsorption and increasing urinary glucose excretion.',
+    mechanismOfActionAr: 'يثبط الناقل المشترك للصوديوم-جلوكوز SGLT2 في الأنبوب الكلوي القريب، فيقلل إعادة امتصاص الجلوكوز ويزيد إفرازه في البول.',
+    halfLife: '~12.9 hours',
+    monitoringParameters: [
+      'وظائف الكلى (eGFR, Creatinine)',
+      'علامات العدوى الفطرية التناسلية والمسالك البولية',
+      'علامات الحماض الكيتوني حتى مع سكر دم طبيعي (Euglycemic DKA)',
+      'ضغط الدم وعلامات الجفاف'
+    ],
+    pregnancyCategory: 'Contraindicated',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يؤخذ بغض النظر عن الطعام.'],
+    adverseEffects: ['عدوى فطرية تناسلية (خاصة في النساء)', 'عدوى المسالك البولية', 'هبوط ضغط وجفاف', 'نادراً: غرغرينا فورنييه'],
+    adverseEffectsAr: ['عدوى فطرية تناسلية (خاصة في النساء)', 'عدوى المسالك البولية', 'هبوط ضغط وجفاف', 'نادراً: غرغرينا فورنييه'],
+    warnings: ['يوقف 3-4 أيام قبل الجراحات الكبرى', 'يوقف مؤقتاً أثناء المرض الحاد أو الصيام الطويل لتجنب DKA'],
+    warningsAr: ['يوقف 3-4 أيام قبل الجراحات الكبرى', 'يوقف مؤقتاً أثناء المرض الحاد أو الصيام الطويل لتجنب DKA'],
+    pearls: [
+      'ينصح المريض بنظافة تناسلية جيدة لتقليل خطر العدوى الفطرية.',
+      'الفائدة القلبية والكلوية تظهر حتى عند المرضى غير المصابين بالسكري.',
+      'يجمع أحياناً مع ميتفورمين أو GLP-1 لكن ينتبه لتراكم خطر الجفاف مع المدرات.'
+    ]
+  },
+  {
+    id: 'sitagliptin',
+    genericName: 'Sitagliptin',
+    genericNameAr: 'سيتاجليبتين',
+    brandNames: ['Januvia', 'جانوفيا'],
+    drugClass: 'DPP-4 Inhibitor',
+    drugClassAr: 'مثبط إنزيم DPP-4',
+    category: 'Rx',
+    route: ['Oral (مرة يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-03',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'محايد وزنياً وخطر منخفض لهبوط السكر عند استخدامه بمفرده',
+      'يحتاج تعديل جرعة كبير حسب وظائف الكلى',
+      'ارتبط نادراً بالتهاب البنكرياس الحاد وآلام مفصلية شديدة'
+    ],
+    indications: [
+      {
+        indication: 'Type 2 Diabetes Mellitus',
+        indicationAr: 'السكري من النوع الثاني',
+        adultDose: '100 mg PO once daily (normal renal function).',
+        adultDoseAr: '100 مجم فموياً مرة يومياً (مع وظائف كلى طبيعية).',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: '100 مجم يومياً (لا يلزم تعديل).',
+      crcl10to50: '50 مجم يومياً لـ CrCl 30-50، و25 مجم يومياً لـ CrCl أقل من 30.',
+      crclBelow10: '25 مجم يومياً.',
+      hemodialysis: '25 مجم يومياً، يعطى بغض النظر عن توقيت الغسيل.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في القصور الكبدي الخفيف إلى المتوسط.',
+    contraindications: ['فرط الحساسية المعروف أو تاريخ وذمة وعائية عصبية (angioedema) مع أي مثبط DPP-4'],
+    mechanismOfAction: 'Inhibits dipeptidyl peptidase-4 enzyme, increasing active incretin levels (GLP-1, GIP) to enhance glucose-dependent insulin release and reduce glucagon.',
+    mechanismOfActionAr: 'يثبط إنزيم DPP-4 فيرفع مستوى هرمونات الإنكريتين النشطة (GLP-1, GIP) لتعزيز إفراز الإنسولين المعتمد على الجلوكوز وخفض الجلوكاجون.',
+    halfLife: '~12.4 hours',
+    monitoringParameters: ['HbA1c', 'وظائف الكلى لتعديل الجرعة', 'أعراض التهاب البنكرياس', 'آلام المفاصل الشديدة غير المبررة'],
+    pregnancyCategory: 'Use with Caution',
+    lactationSafety: 'Limited Data',
+    foodInteractions: ['يؤخذ بغض النظر عن الطعام.'],
+    adverseEffects: ['صداع', 'التهاب البلعوم الأنفي', 'آلام مفصلية (نادراً شديدة)'],
+    adverseEffectsAr: ['صداع', 'التهاب البلعوم الأنفي', 'آلام مفصلية (نادراً شديدة)'],
+    warnings: ['يوقف فوراً عند ظهور علامات التهاب البنكرياس أو وذمة وعائية'],
+    warningsAr: ['يوقف فوراً عند ظهور علامات التهاب البنكرياس أو وذمة وعائية'],
+    pearls: [
+      'من أكثر أدوية السكري أماناً وتحملاً في كبار السن بسبب محايديته الوزنية وقلة هبوط السكر.',
+      'لا يحتاج تدرج جرعة (titration) عكس السلفونيل يوريا أو ميتفورمين.'
+    ]
+  },
+  {
+    id: 'dabigatran',
+    genericName: 'Dabigatran',
+    genericNameAr: 'دابيجاتران',
+    brandNames: ['Pradaxa', 'براداكسا'],
+    drugClass: 'Direct Thrombin Inhibitor (Oral Anticoagulant)',
+    drugClassAr: 'مثبط مباشر للثرومبين (مضاد تخثر فموي)',
+    category: 'Rx',
+    route: ['Oral (مرتين يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-04',
+    targetSpecialties: ['cardiology', 'internal_medicine', 'pharmacy', 'icu_emergency'],
+    keyHighlights: [
+      'الدواء الوحيد من فئة DOAC له ترياق نوعي متاح (Idarucizumab/Praxbind)',
+      'حساس جداً لوظائف الكلى لأن 80% منه يُطرح كلوياً دون تغيير',
+      'لا يُفتح الكبسولة أو يُسحق؛ يفقد فعاليته ويزيد سمّيته عند كسر الغلاف'
+    ],
+    indications: [
+      {
+        indication: 'Nonvalvular Atrial Fibrillation (Stroke Prevention)',
+        indicationAr: 'الرجفان الأذيني غير الصمامي (الوقاية من السكتة الدماغية)',
+        adultDose: '150 mg PO twice daily (CrCl > 30 mL/min).',
+        adultDoseAr: '150 مجم فموياً مرتين يومياً (مع CrCl أكبر من 30 مل/دقيقة).',
+        route: 'Oral'
+      },
+      {
+        indication: 'Treatment of DVT/PE',
+        indicationAr: 'علاج الجلطة الوريدية العميقة والانصمام الرئوي',
+        adultDose: '150 mg PO twice daily after 5-10 days of parenteral anticoagulation.',
+        adultDoseAr: '150 مجم فموياً مرتين يومياً بعد 5-10 أيام من مضاد تخثر حقني.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: '150 مجم مرتين يومياً (لا يلزم تعديل).',
+      crcl10to50: '75-110 مجم مرتين يومياً حسب CrCl ودواعي الاستخدام؛ يراجع بروتوكول محدد لكل حالة.',
+      crclBelow10: 'غير موصى به؛ لا توجد بيانات كافية.',
+      hemodialysis: 'غير موصى به إلا بحذر شديد تحت إشراف متخصص؛ يُزال جزئياً بالغسيل.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في القصور الكبدي الخفيف إلى المتوسط؛ يُتجنب في القصور الشديد (Child-Pugh C).',
+    contraindications: ['نزيف نشط ذو دلالة سريرية', 'صمام قلب ميكانيكي اصطناعي', 'تضيق الصمام التاجي الروماتيزمي الشديد', 'فرط الحساسية المعروف'],
+    mechanismOfAction: 'Direct, reversible inhibitor of free and clot-bound thrombin (Factor IIa), preventing fibrinogen conversion to fibrin.',
+    mechanismOfActionAr: 'مثبط مباشر وقابل للعكس للثرومبين الحر والمرتبط بالجلطة (العامل IIa)، يمنع تحويل الفيبرينوجين إلى فيبرين.',
+    halfLife: '12-17 hours (longer with renal impairment)',
+    monitoringParameters: ['وظائف الكلى دورياً (كل 6-12 شهر أو عند أي تغيّر سريري)', 'علامات النزيف', 'الهيموجلوبين والهيماتوكريت', 'الالتزام بعدم كسر الكبسولة'],
+    pregnancyCategory: 'D',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يمكن تناوله مع أو بدون طعام.'],
+    adverseEffects: ['عسر هضم وحرقة معدية (شائع)', 'نزيف', 'التهاب المعدة'],
+    adverseEffectsAr: ['عسر هضم وحرقة معدية (شائع)', 'نزيف', 'التهاب المعدة'],
+    warnings: ['يوقف قبل الجراحات حسب خطر النزيف ووظائف الكلى', 'خطر تجلط مرتد عند الإيقاف المفاجئ دون بديل'],
+    warningsAr: ['يوقف قبل الجراحات حسب خطر النزيف ووظائف الكلى', 'خطر تجلط مرتد عند الإيقاف المفاجئ دون بديل'],
+    pearls: [
+      'يُحفظ في عبوته الأصلية فقط؛ الرطوبة تحلل الكبسولة خلال أسابيع إذا نُقلت لعلبة أدوية أسبوعية.',
+      'Idarucizumab يعكس تأثيره خلال دقائق في النزيف المهدد للحياة أو الجراحة الطارئة.',
+      'لا يحتاج مراقبة مخبرية روتينية للتخثر عكس الوارفارين.'
+    ]
+  },
+  {
+    id: 'prasugrel',
+    genericName: 'Prasugrel',
+    genericNameAr: 'براسوجريل',
+    brandNames: ['Effient', 'إفينت'],
+    drugClass: 'P2Y12 Platelet Inhibitor (Antiplatelet)',
+    drugClassAr: 'مثبط مستقبلات P2Y12 الصفيحي (مضاد تصاق الصفائح)',
+    category: 'Rx',
+    route: ['Oral (مرة يومياً بعد جرعة التحميل)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-05',
+    targetSpecialties: ['cardiology', 'icu_emergency', 'pharmacy', 'internal_medicine'],
+    keyHighlights: [
+      'يحمل تحذير صندوق أسود لخطر النزيف الشديد والمهدد للحياة',
+      'موانع استعمال صارمة: تاريخ سكتة دماغية/نوبة إقفارية عابرة سابقة',
+      'يُوقف 7 أيام قبل الجراحات الكبرى إن أمكن'
+    ],
+    indications: [
+      {
+        indication: 'Acute Coronary Syndrome managed with PCI',
+        indicationAr: 'المتلازمة الإكليلية الحادة مع قسطرة تداخلية (PCI)',
+        adultDose: 'Loading dose 60 mg PO once, then 10 mg PO once daily with aspirin.',
+        adultDoseAr: 'جرعة تحميل 60 مجم فموياً مرة واحدة، ثم 10 مجم فموياً يومياً مع الأسبرين.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة لكن يستخدم بحذر.',
+      crclBelow10: 'بيانات محدودة؛ يستخدم بحذر شديد.',
+      hemodialysis: 'لا توجد توصية جرعة محددة؛ يستخدم بحذر.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في Child-Pugh A/B؛ غير مدروس في القصور الشديد.',
+    contraindications: ['نزيف نشط ذو دلالة سريرية', 'تاريخ سابق لسكتة دماغية أو نوبة إقفارية عابرة (TIA)', 'فرط الحساسية المعروف'],
+    blackBoxWarning: 'Significant, sometimes fatal, bleeding risk. Not recommended in patients >= 75 years (except high-risk situations), weight <60 kg, or with prior stroke/TIA.',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: خطر نزيف شديد وأحياناً مميت. لا يُنصح به لمن عمره 75 سنة فأكثر (إلا في حالات عالية الخطورة)، أو وزن أقل من 60 كجم، أو من له تاريخ سكتة دماغية/TIA.',
+    mechanismOfAction: 'Irreversibly binds and inhibits the platelet P2Y12 ADP receptor, blocking platelet activation and aggregation.',
+    mechanismOfActionAr: 'يرتبط بشكل غير قابل للعكس بمستقبل P2Y12 الصفيحي ويثبطه، فيمنع تنشيط الصفائح وتجمعها.',
+    halfLife: '~7 hours (active metabolite)',
+    monitoringParameters: ['علامات النزيف (خاصة الهضمي والجلدي)', 'الهيموجلوبين والهيماتوكريت', 'الالتزام المزدوج مع الأسبرين', 'الوزن والعمر كعوامل خطر'],
+    pregnancyCategory: 'B',
+    lactationSafety: 'Limited Data',
+    foodInteractions: ['يمكن تناوله مع أو بدون طعام.'],
+    adverseEffects: ['نزيف (الأكثر خطورة)', 'كدمات', 'نقص صفائح نادر'],
+    adverseEffectsAr: ['نزيف (الأكثر خطورة)', 'كدمات', 'نقص صفائح نادر'],
+    warnings: ['يوقف قبل أي جراحة اختيارية بـ7 أيام', 'لا يستخدم في من لديهم تاريخ TIA/CVA'],
+    warningsAr: ['يوقف قبل أي جراحة اختيارية بـ7 أيام', 'لا يستخدم في من لديهم تاريخ TIA/CVA'],
+    pearls: [
+      'أسرع وأقوى تثبيطاً للصفائح من كلوبيدوجريل لكن بخطر نزيف أعلى.',
+      'يُفضل تجنبه في كبار السن (75+) ومنخفضي الوزن (<60kg) إلا بجرعة مخفضة 5 مجم وتقييم دقيق للمخاطر والفوائد.'
+    ]
+  },
+  {
+    id: 'isotretinoin',
+    genericName: 'Isotretinoin',
+    genericNameAr: 'إيزوتريتينوين',
+    brandNames: ['Accutane', 'Roaccutane', 'أكيوتين', 'روأكيوتين'],
+    drugClass: 'Systemic Retinoid',
+    drugClassAr: 'مشتق فيتامين أ الجهازي (ريتينويد)',
+    category: 'Rx',
+    route: ['Oral (مرتين يومياً مع الطعام)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-06',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'مشوه جنيني شديد (Teratogenic)؛ يتطلب برنامج منع حمل صارم موثق (iPLEDGE أو ما يعادله)',
+      'يتطلب فحص دهون الدم ووظائف الكبد قبل وأثناء العلاج',
+      'ارتبط بتقلبات مزاجية واكتئاب؛ يُراقب الحالة النفسية'
+    ],
+    indications: [
+      {
+        indication: 'Severe Recalcitrant Nodulocystic Acne',
+        indicationAr: 'حب الشباب العقدي الكيسي الشديد المقاوم للعلاج',
+        adultDose: '0.5-1 mg/kg/day PO divided twice daily for 15-20 weeks; cumulative dose 120-150 mg/kg.',
+        adultDoseAr: '0.5-1 مجم/كجم/يوم فموياً مقسمة على جرعتين لمدة 15-20 أسبوعاً؛ الجرعة التراكمية المستهدفة 120-150 مجم/كجم.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة عادة.',
+      crcl10to50: 'يبدأ بجرعة منخفضة (0.5 مجم/كجم) مع المراقبة.',
+      crclBelow10: 'يستخدم بحذر شديد مع جرعة منخفضة ومراقبة لصيقة.',
+      hemodialysis: 'بيانات محدودة؛ يستخدم تحت إشراف متخصص.'
+    },
+    hepaticAdjustment: 'يُمنع في القصور الكبدي النشط؛ يراقب إنزيمات الكبد شهرياً.',
+    contraindications: [
+      'الحمل أو التخطيط للحمل أو الإرضاع',
+      'فرط حساسية معروف للريتينويدات',
+      'فرط شحوم الدم الشديد غير المضبوط',
+      'قصور كبدي نشط'
+    ],
+    blackBoxWarning: 'Severe teratogenicity (major birth defects). Must enroll in a pregnancy prevention risk management program; two forms of contraception required; monthly pregnancy tests.',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: تشوه جنيني شديد. يجب التسجيل في برنامج إدارة خطر منع الحمل، واستخدام وسيلتين لمنع الحمل، وإجراء اختبار حمل شهري.',
+    mechanismOfAction: 'Reduces sebaceous gland size and sebum production, normalizes follicular keratinization, and has anti-inflammatory/immunomodulatory effects.',
+    mechanismOfActionAr: 'يقلل حجم الغدد الدهنية وإفراز الزهم، وينظم تقرن بصيلات الشعر، وله تأثير مضاد للالتهاب ومعدّل للمناعة.',
+    halfLife: '~21 hours',
+    monitoringParameters: [
+      'اختبار حمل شهري إلزامي للنساء في سن الإنجاب',
+      'دهون الدم (Triglycerides, Cholesterol) قبل وأثناء العلاج',
+      'إنزيمات الكبد (ALT, AST)',
+      'الحالة المزاجية وعلامات الاكتئاب',
+      'جفاف الجلد والشفاه والعينين'
+    ],
+    pregnancyCategory: 'X',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يؤخذ مع الطعام الدسم لزيادة الامتصاص بشكل ملحوظ.', 'يتجنب مكملات فيتامين أ الإضافية لتفادي السمّية التراكمية.'],
+    adverseEffects: ['جفاف شديد في الجلد والشفاه والعينين (شائع جداً)', 'ارتفاع دهون الدم', 'آلام مفصلية وعضلية', 'حساسية للضوء'],
+    adverseEffectsAr: ['جفاف شديد في الجلد والشفاه والعينين (شائع جداً)', 'ارتفاع دهون الدم', 'آلام مفصلية وعضلية', 'حساسية للضوء'],
+    warnings: ['يمنع التبرع بالدم أثناء العلاج ولمدة شهر بعده', 'لا يستخدم مع التتراسيكلين (خطر ارتفاع ضغط المخ الكاذب)', 'مراقبة نفسية دقيقة لأي تغير مزاجي'],
+    warningsAr: ['يمنع التبرع بالدم أثناء العلاج ولمدة شهر بعده', 'لا يستخدم مع التتراسيكلين (خطر ارتفاع ضغط المخ الكاذب)', 'مراقبة نفسية دقيقة لأي تغير مزاجي'],
+    pearls: [
+      'يصرف حصراً عبر برنامج توزيع مقيد يتطلب تسجيل الطبيب والصيدلية والمريضة.',
+      'تحسن حب الشباب قد يسبقه تفاقم مؤقت في الأسابيع الأولى من العلاج.',
+      'يُنصح باستخدام مرطب شفاه ومرطب جلد وواقي شمسي يومياً طوال فترة العلاج.'
+    ]
+  },
+  {
+    id: 'clobetasol_propionate',
+    genericName: 'Clobetasol Propionate',
+    genericNameAr: 'كلوبيتاسول بروبيونات',
+    brandNames: ['Dermovate', 'ديرموفيت'],
+    drugClass: 'Super-High Potency Topical Corticosteroid',
+    drugClassAr: 'كورتيزون موضعي فائق القوة',
+    category: 'Rx',
+    route: ['Topical (مرتين يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-07',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'من أقوى فئات الكورتيزون الموضعي؛ مدة الاستخدام المتصل محدودة بأسبوعين عادة',
+      'يتجنب على الوجه وثنايا الجلد والمناطق التناسلية لخطر الضمور الجلدي',
+      'الاستخدام على مساحات كبيرة أو تحت ضمادات محكمة يزيد الامتصاص الجهازي وخطر كبت الغدة الكظرية'
+    ],
+    indications: [
+      {
+        indication: 'Moderate to Severe Corticosteroid-Responsive Dermatoses (e.g., psoriasis, severe eczema)',
+        indicationAr: 'الأمراض الجلدية المتوسطة إلى الشديدة المستجيبة للكورتيزون (مثل الصدفية والأكزيما الشديدة)',
+        adultDose: 'Apply thin layer to affected area twice daily; limit to 2 consecutive weeks, max 50 g/week.',
+        adultDoseAr: 'طبقة رقيقة على المنطقة المصابة مرتين يومياً؛ لا يتجاوز الاستخدام المتصل أسبوعين، وبحد أقصى 50 جم أسبوعياً.',
+        route: 'Topical'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة (امتصاص جهازي ضئيل عادة).',
+      crcl10to50: 'لا يلزم تعديل عادة؛ يراقب عند استخدام مساحات واسعة.',
+      crclBelow10: 'يستخدم بحذر مع تحديد المساحة والمدة.',
+      hemodialysis: 'لا توجد بيانات خاصة؛ يستخدم بأقل مساحة ومدة ممكنة.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة عادة لضآلة الامتصاص الجهازي.',
+    contraindications: ['عدوى جلدية فيروسية أو فطرية أو بكتيرية غير معالجة في موضع التطبيق', 'حب الشباب الوردي (Rosacea)', 'التهاب الجلد حول الفم', 'فرط الحساسية المعروف'],
+    mechanismOfAction: 'Binds glucocorticoid receptors, suppressing inflammatory mediators (cytokines, prostaglandins) and causing vasoconstriction.',
+    mechanismOfActionAr: 'يرتبط بمستقبلات الجلوكوكورتيكويد، فيثبط الوسائط الالتهابية (السيتوكينات والبروستاجلاندين) ويسبب تضيقاً وعائياً.',
+    halfLife: 'Systemic absorption minimal with intact skin',
+    monitoringParameters: ['مساحة ومدة الاستخدام', 'علامات ضمور الجلد أو توسع الشعيرات', 'كبت محور الغدة الكظرية عند الاستخدام الواسع المطول', 'علامات العدوى الموضعية'],
+    pregnancyCategory: 'C',
+    lactationSafety: 'Use with Caution',
+    foodInteractions: ['غير منطبق (استخدام موضعي).'],
+    adverseEffects: ['ضمور الجلد وترقق', 'توسع الشعيرات الدموية', 'حب شباب ستيرويدي', 'علامات تمدد جلدية (striae)'],
+    adverseEffectsAr: ['ضمور الجلد وترقق', 'توسع الشعيرات الدموية', 'حب شباب ستيرويدي', 'علامات تمدد جلدية (striae)'],
+    warnings: ['لا يستخدم تحت ضمادة محكمة إلا بتوجيه طبي', 'الإيقاف المفاجئ بعد استخدام مطول قد يسبب ارتداد المرض'],
+    warningsAr: ['لا يستخدم تحت ضمادة محكمة إلا بتوجيه طبي', 'الإيقاف المفاجئ بعد استخدام مطول قد يسبب ارتداد المرض'],
+    pearls: [
+      'يُستخدم عادة كعلاج نبضي (أيام محددة أسبوعياً) للحالات المزمنة لتقليل خطر الضمور الجلدي طويل الأمد.',
+      'يُفضل الانتقال لكورتيزون أضعف فور تحسن الحالة (خطة التدرج التنازلي).'
+    ]
+  },
+  {
+    id: 'adapalene',
+    genericName: 'Adapalene',
+    genericNameAr: 'أدابالين',
+    brandNames: ['Differin', 'ديفرين'],
+    drugClass: 'Topical Retinoid',
+    drugClassAr: 'ريتينويد موضعي',
+    category: 'Rx',
+    route: ['Topical (مرة واحدة مساءً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-08',
+    targetSpecialties: ['internal_medicine', 'pharmacy'],
+    keyHighlights: [
+      'أكثر ريتينويدات موضعية تحملاً وأقلها تهيجاً مقارنة بالتريتينوين',
+      'متاح بدون وصفة طبية بتركيز 0.1% في بعض الأسواق للحالات الخفيفة',
+      'يزيد الحساسية للشمس؛ يُشدد على استخدام واقي الشمس'
+    ],
+    indications: [
+      {
+        indication: 'Acne Vulgaris (mild to moderate)',
+        indicationAr: 'حب الشباب الشائع (خفيف إلى متوسط)',
+        adultDose: 'Apply a pea-sized amount to affected area once daily at bedtime after cleansing.',
+        adultDoseAr: 'تطبيق كمية بحجم حبة البازلاء على المنطقة المصابة مرة يومياً مساءً بعد التنظيف.',
+        route: 'Topical'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة.',
+      crclBelow10: 'لا يلزم تعديل الجرعة (امتصاص جهازي ضئيل).',
+      hemodialysis: 'لا توجد قيود خاصة.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة.',
+    contraindications: ['فرط الحساسية المعروف للأدابالين'],
+    mechanismOfAction: 'Retinoid-like compound that normalizes follicular keratinization and has anti-inflammatory activity, preventing microcomedone formation.',
+    mechanismOfActionAr: 'مركب شبيه بالريتينويد ينظم تقرن بصيلات الشعر وله فعالية مضادة للالتهاب، فيمنع تكون البثور الدقيقة الأولية.',
+    halfLife: 'Minimal systemic absorption',
+    monitoringParameters: ['تهيج الجلد واحمراره خاصة في الأسابيع الأولى', 'الاستجابة السريرية بعد 8-12 أسبوعاً'],
+    pregnancyCategory: 'C',
+    lactationSafety: 'Limited Data',
+    foodInteractions: ['غير منطبق (استخدام موضعي).'],
+    adverseEffects: ['احمرار وجفاف وتقشر الجلد (شائع في البداية)', 'حرقان خفيف عند التطبيق'],
+    adverseEffectsAr: ['احمرار وجفاف وتقشر الجلد (شائع في البداية)', 'حرقان خفيف عند التطبيق'],
+    warnings: ['يزيد الحساسية للأشعة فوق البنفسجية', 'يتجنب استخدامه مع مقشرات أخرى قوية في نفس الوقت لتقليل التهيج'],
+    warningsAr: ['يزيد الحساسية للأشعة فوق البنفسجية', 'يتجنب استخدامه مع مقشرات أخرى قوية في نفس الوقت لتقليل التهيج'],
+    pearls: [
+      'يُنصح ببدء الاستخدام كل ليلتين ثم زيادة التكرار تدريجياً لتقليل التهيج (Start low, go slow).',
+      'النتائج الواضحة تحتاج 8-12 أسبوعاً من الالتزام المستمر.'
+    ]
+  },
+  {
+    id: 'latanoprost',
+    genericName: 'Latanoprost',
+    genericNameAr: 'لاتانوبروست',
+    brandNames: ['Xalatan', 'زالاتان'],
+    drugClass: 'Prostaglandin F2-alpha Analog (Ophthalmic)',
+    drugClassAr: 'مماثل البروستاجلاندين F2 ألفا (قطرة عينية)',
+    category: 'Rx',
+    route: ['Ophthalmic (قطرة مرة واحدة مساءً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-09',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'خط العلاج الأول الأكثر شيوعاً لخفض ضغط العين في الجلوكوما؛ جرعة واحدة مسائية فقط',
+      'قد يسبب تغيراً دائماً في لون القزحية (تحول للبني) خاصة في العيون ذات الألوان المختلطة',
+      'يطيل ويغمّق رموش العين مع الاستخدام المزمن'
+    ],
+    indications: [
+      {
+        indication: 'Open-Angle Glaucoma / Ocular Hypertension',
+        indicationAr: 'الجلوكوما مفتوحة الزاوية / ارتفاع ضغط العين',
+        adultDose: 'One drop in affected eye(s) once daily in the evening.',
+        adultDoseAr: 'قطرة واحدة في العين (العينين) المصابة مرة يومياً مساءً.',
+        route: 'Ophthalmic'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة (امتصاص جهازي ضئيل جداً).',
+      crclBelow10: 'لا يلزم تعديل الجرعة.',
+      hemodialysis: 'لا توجد قيود خاصة.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة.',
+    contraindications: ['فرط الحساسية المعروف للاتانوبروست أو أي مكون في التركيبة'],
+    mechanismOfAction: 'Prostaglandin analog that increases uveoscleral outflow of aqueous humor, reducing intraocular pressure.',
+    mechanismOfActionAr: 'مماثل بروستاجلاندين يزيد التصريف فوق الصلبة للخلط المائي في العين، فيخفض ضغط العين الداخلي.',
+    halfLife: '~17 minutes (rapidly metabolized)',
+    monitoringParameters: ['ضغط العين الداخلي دورياً', 'تغير لون القزحية', 'احمرار الملتحمة', 'الالتزام بالتوقيت المسائي الثابت'],
+    pregnancyCategory: 'C',
+    lactationSafety: 'Use with Caution',
+    foodInteractions: ['غير منطبق (استخدام عيني موضعي).'],
+    adverseEffects: ['احمرار العين (شائع)', 'تغير دائم في لون القزحية', 'إطالة وتغميق الرموش', 'تهيج خفيف عند التقطير'],
+    adverseEffectsAr: ['احمرار العين (شائع)', 'تغير دائم في لون القزحية', 'إطالة وتغميق الرموش', 'تهيج خفيف عند التقطير'],
+    warnings: ['يُنتظر 5 دقائق على الأقل بين هذه القطرة وأي قطرة عينية أخرى', 'يُحذر المريض من احتمال تغير لون العين بشكل دائم'],
+    warningsAr: ['يُنتظر 5 دقائق على الأقل بين هذه القطرة وأي قطرة عينية أخرى', 'يُحذر المريض من احتمال تغير لون العين بشكل دائم'],
+    pearls: [
+      'يُحفظ في الثلاجة قبل الفتح، وبعد الفتح يمكن حفظه بحرارة الغرفة لمدة 6 أسابيع فقط.',
+      'الجرعة المسائية الوحيدة تجعله الخيار المفضل للالتزام العلاجي طويل الأمد.'
+    ]
+  },
+  {
+    id: 'timolol_ophthalmic',
+    genericName: 'Timolol (Ophthalmic)',
+    genericNameAr: 'تيمولول (قطرة عينية)',
+    brandNames: ['Timoptic', 'تيموبتيك'],
+    drugClass: 'Non-Selective Beta-Blocker (Ophthalmic)',
+    drugClassAr: 'حاصر بيتا غير انتقائي (قطرة عينية)',
+    category: 'Rx',
+    route: ['Ophthalmic (قطرة مرة أو مرتين يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-10',
+    targetSpecialties: ['internal_medicine', 'cardiology', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'امتصاص جهازي كافٍ ليسبب نفس موانع حاصرات بيتا الفموية (ربو، بطء قلب، حصار AF)',
+      'الضغط على كيس الدمع (Nasolacrimal occlusion) دقيقة واحدة بعد التقطير يقلل الامتصاص الجهازي بشكل كبير',
+      'يُستخدم كبديل أو إضافة للبروستاجلاندين في الجلوكوما'
+    ],
+    indications: [
+      {
+        indication: 'Open-Angle Glaucoma / Ocular Hypertension',
+        indicationAr: 'الجلوكوما مفتوحة الزاوية / ارتفاع ضغط العين',
+        adultDose: '1 drop of 0.25-0.5% solution in affected eye(s) once or twice daily.',
+        adultDoseAr: 'قطرة واحدة من محلول 0.25-0.5% في العين المصابة مرة أو مرتين يومياً.',
+        route: 'Ophthalmic'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل عادة؛ يراقب الأعراض الجهازية.',
+      crclBelow10: 'يستخدم بحذر مع مراقبة معدل ضربات القلب والضغط.',
+      hemodialysis: 'يستخدم بحذر؛ يراقب الأعراض الجهازية.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة عادة.',
+    contraindications: ['الربو القصبي أو مرض الانسداد الرئوي المزمن الشديد', 'بطء القلب الجيبي الشديد', 'حصار قلبي من الدرجة الثانية أو الثالثة', 'قصور القلب غير المعوض', 'فرط الحساسية المعروف'],
+    mechanismOfAction: 'Non-selective beta-adrenergic antagonist that reduces aqueous humor production in the ciliary body, lowering intraocular pressure.',
+    mechanismOfActionAr: 'مضاد غير انتقائي لمستقبلات بيتا الأدرينالية يقلل إنتاج الخلط المائي في الجسم الهدبي، فيخفض ضغط العين.',
+    halfLife: '~4 hours (ophthalmic, systemic absorption variable)',
+    monitoringParameters: ['ضغط العين الداخلي', 'معدل ضربات القلب وضغط الدم (خاصة في كبار السن وأمراض القلب)', 'أعراض تشنج الشعب الهوائية', 'علامات الامتصاص الجهازي'],
+    pregnancyCategory: 'C',
+    lactationSafety: 'Use with Caution',
+    foodInteractions: ['غير منطبق (استخدام عيني موضعي).'],
+    adverseEffects: ['حرقان وتهيج خفيف عند التقطير', 'بطء القلب (امتصاص جهازي)', 'تعب وإرهاق', 'تفاقم الربو عند المستعدين'],
+    adverseEffectsAr: ['حرقان وتهيج خفيف عند التقطير', 'بطء القلب (امتصاص جهازي)', 'تعب وإرهاق', 'تفاقم الربو عند المستعدين'],
+    warnings: ['يمنع في مرضى الربو حتى مع الاستخدام الموضعي فقط', 'ينتبه لتراكم تأثيره مع حاصرات بيتا الفموية في نفس المريض'],
+    warningsAr: ['يمنع في مرضى الربو حتى مع الاستخدام الموضعي فقط', 'ينتبه لتراكم تأثيره مع حاصرات بيتا الفموية في نفس المريض'],
+    pearls: [
+      'يُعلّم المريض الضغط الخفيف على زاوية العين الداخلية (كيس الدمع) لمدة دقيقة بعد التقطير لتقليل التأثيرات الجهازية.',
+      'يُفحص المريض عن تاريخ الربو أو أمراض القلب قبل البدء، فهذه قطرة بتأثير جهازي حقيقي وليست موضعية بحتة.'
+    ]
+  },
+  {
+    id: 'imatinib',
+    genericName: 'Imatinib',
+    genericNameAr: 'إيماتينيب',
+    brandNames: ['Gleevec', 'Glivec', 'جليفيك'],
+    drugClass: 'BCR-ABL Tyrosine Kinase Inhibitor',
+    drugClassAr: 'مثبط كيناز التيروزين BCR-ABL',
+    category: 'Rx',
+    route: ['Oral (مرة أو مرتين يومياً مع الطعام)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-11',
+    targetSpecialties: ['oncology', 'pharmacy', 'internal_medicine'],
+    keyHighlights: [
+      'أحدث ثورة في علاج ابيضاض الدم النقوي المزمن (CML) وحوّله لمرض يُدار مزمنياً',
+      'تفاعلات دوائية كثيرة عبر إنزيم CYP3A4؛ يتجنب مع محرضات/مثبطات قوية',
+      'يتطلب مراقبة دورية بالـ PCR الجزيئي لنسخ BCR-ABL لتقييم الاستجابة'
+    ],
+    indications: [
+      {
+        indication: 'Chronic Myeloid Leukemia (Philadelphia chromosome-positive)',
+        indicationAr: 'ابيضاض الدم النقوي المزمن (الموجب لكروموسوم فيلادلفيا)',
+        adultDose: '400 mg PO once daily (chronic phase); up to 600-800 mg/day in accelerated/blast phase.',
+        adultDoseAr: '400 مجم فموياً مرة يومياً (المرحلة المزمنة)؛ حتى 600-800 مجم/يوم في المرحلة المتسارعة أو الانفجارية.',
+        route: 'Oral'
+      },
+      {
+        indication: 'GIST (Gastrointestinal Stromal Tumor), KIT-positive',
+        indicationAr: 'الورم السدوي المعدي المعوي الموجب لمستقبل KIT',
+        adultDose: '400-600 mg PO once daily depending on disease setting.',
+        adultDoseAr: '400-600 مجم فموياً مرة يومياً حسب طبيعة المرض.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'تخفيض الجرعة الابتدائية بنسبة 50% تقريباً مع المراقبة الدقيقة.',
+      crclBelow10: 'يستخدم بحذر شديد تحت إشراف أخصائي الأورام مع تخفيض الجرعة.',
+      hemodialysis: 'بيانات محدودة؛ يستخدم بحذر شديد.'
+    },
+    hepaticAdjustment: 'تخفيض الجرعة حسب درجة القصور الكبدي ومراقبة إنزيمات الكبد دورياً.',
+    contraindications: ['فرط الحساسية المعروف للإيماتينيب'],
+    mechanismOfAction: 'Selectively inhibits BCR-ABL tyrosine kinase (and KIT, PDGFR), blocking proliferation of Philadelphia-chromosome-positive leukemic cells.',
+    mechanismOfActionAr: 'يثبط بشكل انتقائي كيناز التيروزين BCR-ABL (وكذلك KIT وPDGFR)، فيمنع تكاثر الخلايا اللوكيمية الموجبة لكروموسوم فيلادلفيا.',
+    halfLife: '~18 hours',
+    monitoringParameters: ['تعداد الدم الكامل (أسبوعياً ثم شهرياً)', 'إنزيمات الكبد', 'الاستجابة الجزيئية (BCR-ABL PCR) كل 3 أشهر', 'احتباس السوائل والوذمة'],
+    pregnancyCategory: 'D',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يؤخذ مع وجبة طعام وكأس كبير من الماء لتقليل تهيج المعدة.', 'يتجنب عصير الجريب فروت (يثبط CYP3A4 ويزيد مستوى الدواء).'],
+    adverseEffects: ['غثيان وإسهال', 'وذمة واحتباس سوائل (خاصة حول العين)', 'تشنجات عضلية', 'نقص تعداد الدم (قلة الكريات البيض والصفائح)'],
+    adverseEffectsAr: ['غثيان وإسهال', 'وذمة واحتباس سوائل (خاصة حول العين)', 'تشنجات عضلية', 'نقص تعداد الدم (قلة الكريات البيض والصفائح)'],
+    warnings: ['تفاعلات دوائية خطيرة مع محرضات/مثبطات CYP3A4 القوية (مثل الريفامبين والأزولات)', 'يراقب وظائف الكبد بانتظام'],
+    warningsAr: ['تفاعلات دوائية خطيرة مع محرضات/مثبطات CYP3A4 القوية (مثل الريفامبين والأزولات)', 'يراقب وظائف الكبد بانتظام'],
+    pearls: [
+      'الالتزام اليومي الصارم ضروري جداً؛ انقطاع الجرعات يرتبط بفقدان الاستجابة الجزيئية ومقاومة الدواء.',
+      'أول مثبط كيناز تيروزين مُعتمد، ويبقى معياراً مرجعياً رغم ظهور أجيال أحدث (داساتينيب، نيلوتينيب) لحالات المقاومة.'
+    ]
+  },
+  {
+    id: 'rituximab',
+    genericName: 'Rituximab',
+    genericNameAr: 'ريتوكسيماب',
+    brandNames: ['Rituxan', 'MabThera', 'ريتوكسان', 'مابثيرا'],
+    drugClass: 'Anti-CD20 Monoclonal Antibody',
+    drugClassAr: 'جسم مضاد وحيد النسيلة ضد CD20',
+    category: 'Rx',
+    route: ['IV Infusion (حسب البروتوكول)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-12',
+    targetSpecialties: ['oncology', 'icu_emergency', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'يتطلب علاجاً وقائياً قبل كل جرعة (مضاد هيستامين + خافض حرارة ± كورتيزون) لتقليل تفاعلات الحقن',
+      'خطر إعادة تنشيط فيروس التهاب الكبد B؛ يُفحص HBsAg وanti-HBc قبل البدء إلزامياً',
+      'يستخدم في أمراض أورام الدم (الليمفوما) وأمراض مناعية ذاتية (الروماتويد، الذئبة)'
+    ],
+    indications: [
+      {
+        indication: 'Non-Hodgkin Lymphoma (CD20-positive)',
+        indicationAr: 'ليمفوما اللاهودجكين (موجبة CD20)',
+        adultDose: '375 mg/m2 IV infusion once weekly for 4-8 doses per protocol.',
+        adultDoseAr: '375 مجم/م² تسريب وريدي مرة أسبوعياً لـ4-8 جرعات حسب البروتوكول.',
+        route: 'Intravenous'
+      },
+      {
+        indication: 'Rheumatoid Arthritis (moderate-severe, inadequate response to TNF inhibitors)',
+        indicationAr: 'التهاب المفاصل الروماتويدي المتوسط-الشديد غير المستجيب لمثبطات TNF',
+        adultDose: '1000 mg IV, repeated after 2 weeks; course may be repeated every 24 weeks based on response.',
+        adultDoseAr: '1000 مجم تسريباً وريدياً، تكرر بعد أسبوعين؛ يمكن تكرار الدورة كل 24 أسبوعاً حسب الاستجابة.',
+        route: 'Intravenous'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة عادة.',
+      crclBelow10: 'بيانات محدودة؛ يستخدم بحذر مع مراقبة سريرية.',
+      hemodialysis: 'لا توجد توصية جرعة خاصة؛ يستخدم تحت إشراف أخصائي.'
+    },
+    hepaticAdjustment: 'لا توجد توصية تعديل جرعة محددة؛ يراقب وظائف الكبد خاصة عند خطر التهاب الكبد B.',
+    contraindications: ['فرط الحساسية الشديد المعروف للريتوكسيماب أو بروتينات الفئران', 'عدوى نشطة شديدة غير مسيطر عليها'],
+    blackBoxWarning: 'Fatal infusion reactions, Tumor Lysis Syndrome, severe mucocutaneous reactions, and Hepatitis B virus reactivation (can cause fulminant hepatitis and death).',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: تفاعلات تسريب قد تكون مميتة، متلازمة انحلال الورم، تفاعلات جلدية مخاطية شديدة، وإعادة تنشيط فيروس التهاب الكبد B (قد يسبب التهاب كبد خاطف ووفاة).',
+    mechanismOfAction: 'Chimeric monoclonal antibody targeting CD20 antigen on B-lymphocytes, triggering complement-dependent and antibody-dependent cytotoxicity leading to B-cell depletion.',
+    mechanismOfActionAr: 'جسم مضاد وحيد النسيلة خيمري يستهدف مستضد CD20 على الخلايا الليمفاوية البائية، فيحفز السمّية الخلوية المعتمدة على المتممة والأجسام المضادة، مما يؤدي لاستنزاف الخلايا البائية.',
+    halfLife: '~18-32 days (variable, increases with repeated dosing)',
+    monitoringParameters: ['فحص التهاب الكبد B (HBsAg, anti-HBc) قبل البدء', 'العلامات الحيوية أثناء التسريب (خطر تفاعل حاد)', 'تعداد الدم الكامل', 'علامات متلازمة انحلال الورم في الأورام سريعة النمو'],
+    pregnancyCategory: 'Use with Caution',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['غير منطبق (تسريب وريدي).'],
+    adverseEffects: ['تفاعلات التسريب (حمى، قشعريرة، هبوط ضغط) خاصة في الجرعة الأولى', 'عدوى (نقص مناعة مرتبط باستنزاف الخلايا البائية)', 'نقص تعداد الدم', 'نادراً: اعتلال الدماغ متعدد البؤر التقدمي (PML)'],
+    adverseEffectsAr: ['تفاعلات التسريب (حمى، قشعريرة، هبوط ضغط) خاصة في الجرعة الأولى', 'عدوى (نقص مناعة مرتبط باستنزاف الخلايا البائية)', 'نقص تعداد الدم', 'نادراً: اعتلال الدماغ متعدد البؤر التقدمي (PML)'],
+    warnings: ['يُعطى تحت مراقبة طبية لصيقة مع تجهيزات الإنعاش خاصة في أول تسريب', 'يفحص لالتهاب الكبد B إلزامياً قبل كل دورة علاج جديدة'],
+    warningsAr: ['يُعطى تحت مراقبة طبية لصيقة مع تجهيزات الإنعاش خاصة في أول تسريب', 'يفحص لالتهاب الكبد B إلزامياً قبل كل دورة علاج جديدة'],
+    pearls: [
+      'معدل التسريب يبدأ بطيئاً جداً ويُرفع تدريجياً حسب التحمل؛ الجرعة الأولى الأعلى خطورة لتفاعلات الحقن.',
+      'يُعطى عادة مع بريميدات (Paracetamol + Antihistamine ± Corticosteroid) قبل كل جرعة بـ30-60 دقيقة.'
+    ]
+  },
+  {
+    id: 'paclitaxel',
+    genericName: 'Paclitaxel',
+    genericNameAr: 'باكليتاكسيل',
+    brandNames: ['Taxol', 'تاكسول'],
+    drugClass: 'Taxane Chemotherapy Agent (Mitotic Inhibitor)',
+    drugClassAr: 'عامل كيميائي من فئة التاكسان (مثبط انقسام خلوي)',
+    category: 'Rx',
+    route: ['IV Infusion'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-13',
+    targetSpecialties: ['oncology', 'icu_emergency', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'يتطلب علاجاً وقائياً إلزامياً (كورتيزون + مضاد هيستامين H1/H2) قبل كل جرعة لمنع تفاعلات فرط الحساسية الشديدة',
+      'مذيب الدواء (Cremophor EL) هو السبب الرئيسي لتفاعلات الحساسية، وليس الباكليتاكسيل نفسه غالباً',
+      'اعتلال الأعصاب الطرفي تراكمي ويحدد سقف الجرعة التراكمية في كثير من البروتوكولات'
+    ],
+    indications: [
+      {
+        indication: 'Breast, Ovarian, and Non-Small Cell Lung Cancer',
+        indicationAr: 'سرطان الثدي والمبيض وسرطان الرئة غير صغير الخلايا',
+        adultDose: '135-175 mg/m2 IV over 3 hours every 3 weeks, per protocol.',
+        adultDoseAr: '135-175 مجم/م² تسريباً وريدياً على مدى 3 ساعات كل 3 أسابيع حسب البروتوكول.',
+        route: 'Intravenous'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة عادة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة عادة؛ يراقب السمّية.',
+      crclBelow10: 'بيانات محدودة؛ يستخدم بحذر مع مراقبة لصيقة لأخصائي الأورام.',
+      hemodialysis: 'بيانات محدودة؛ يستخدم تحت إشراف متخصص.'
+    },
+    hepaticAdjustment: 'تخفيض الجرعة مطلوب حسب مستوى البيليروبين وإنزيمات الكبد وفق بروتوكولات محددة.',
+    contraindications: ['فرط حساسية شديد سابق للباكليتاكسيل أو مذيبه (Cremophor EL)', 'نقص العدلات الشديد الأساسي (دون تصحيح)'],
+    mechanismOfAction: 'Binds to tubulin, stabilizing microtubules and preventing their depolymerization, which arrests cell division in the G2/M phase.',
+    mechanismOfActionAr: 'يرتبط بالتيوبيولين ويثبت الأنيبيبات الدقيقة ويمنع تفككها، مما يوقف الانقسام الخلوي في طور G2/M.',
+    halfLife: '~3-52 hours (dose and schedule dependent)',
+    monitoringParameters: ['تعداد الدم الكامل قبل كل دورة (خطر نقص العدلات الشديد)', 'علامات اعتلال الأعصاب الطرفي', 'العلامات الحيوية أثناء التسريب (خطر فرط الحساسية)', 'وظائف الكبد'],
+    pregnancyCategory: 'D',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['غير منطبق (تسريب وريدي).'],
+    adverseEffects: ['نقص العدلات الشديد (الأكثر شيوعاً وخطورة)', 'اعتلال الأعصاب الطرفي الحسي', 'تساقط الشعر الكامل', 'آلام عضلية ومفصلية بعد التسريب بيومين تقريباً'],
+    adverseEffectsAr: ['نقص العدلات الشديد (الأكثر شيوعاً وخطورة)', 'اعتلال الأعصاب الطرفي الحسي', 'تساقط الشعر الكامل', 'آلام عضلية ومفصلية بعد التسريب بيومين تقريباً'],
+    warnings: ['يُعطى العلاج الوقائي قبل التسريب بـ12 و6 ساعات (ديكساميثازون) بالإضافة لمضادات الهيستامين قبل التسريب مباشرة', 'يستخدم أنابيب خالية من PVC وDEHP لتفادي تسرب المواد من الأنابيب البلاستيكية'],
+    warningsAr: ['يُعطى العلاج الوقائي قبل التسريب بـ12 و6 ساعات (ديكساميثازون) بالإضافة لمضادات الهيستامين قبل التسريب مباشرة', 'يستخدم أنابيب خالية من PVC وDEHP لتفادي تسرب المواد من الأنابيب البلاستيكية'],
+    pearls: [
+      'معظم تفاعلات فرط الحساسية الشديدة تحدث خلال أول 10 دقائق من التسريب الأول؛ تراقب العلامات الحيوية عن قرب في هذه الفترة.',
+      'الصيغ الحديثة المرتبطة بالألبومين (Nab-paclitaxel/Abraxane) لا تحتاج علاجاً وقائياً لأنها خالية من Cremophor EL.'
+    ]
+  },
+  {
+    id: 'dolutegravir',
+    genericName: 'Dolutegravir',
+    genericNameAr: 'دولوتيجرافير',
+    brandNames: ['Tivicay', 'تيفيكاي'],
+    drugClass: 'HIV Integrase Strand Transfer Inhibitor (INSTI)',
+    drugClassAr: 'مثبط دمج الفيروس في الحمض النووي (INSTI)',
+    category: 'Rx',
+    route: ['Oral (مرة يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-14',
+    targetSpecialties: ['infectious_diseases', 'internal_medicine', 'pharmacy'],
+    keyHighlights: [
+      'من الأدوية الأساسية في معظم بروتوكولات العلاج الأول لفيروس الإيدز (ART) لقوة فعاليته وعائق مقاومة عالٍ',
+      'يرفع مستوى الكرياتينين بشكل غير ضار (يثبط إفرازه الأنبوبي) دون التأثير الفعلي على GFR الحقيقي',
+      'يجب الفصل الزمني عن مضادات الحموضة والمكملات المعدنية (كالسيوم، حديد، مغنيسيوم) بساعتين على الأقل'
+    ],
+    indications: [
+      {
+        indication: 'HIV-1 Infection (combination antiretroviral therapy)',
+        indicationAr: 'عدوى فيروس نقص المناعة البشرية (ضمن علاج ثلاثي مركب)',
+        adultDose: '50 mg PO once daily (treatment-naive or INSTI-naive); 50 mg twice daily if INSTI resistance suspected.',
+        adultDoseAr: '50 مجم فموياً مرة يومياً (للمرضى الجدد أو غير المقاومين)؛ 50 مجم مرتين يومياً عند الاشتباه بمقاومة لمثبطات الدمج.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة.',
+      crclBelow10: 'لا يلزم تعديل الجرعة؛ بيانات محدودة في القصور الشديد جداً.',
+      hemodialysis: 'لا توجد بيانات كافية؛ يستخدم بحذر.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في Child-Pugh A/B؛ غير مدروس في القصور الشديد.',
+    contraindications: ['الاستخدام المصاحب مع دوفيتيليد (Dofetilide)', 'فرط الحساسية المعروف للدولوتيجرافير'],
+    mechanismOfAction: 'Inhibits HIV integrase enzyme, blocking strand transfer step essential for viral DNA integration into host genome.',
+    mechanismOfActionAr: 'يثبط إنزيم الدمج الفيروسي (Integrase)، فيمنع خطوة نقل السلسلة اللازمة لدمج الحمض النووي الفيروسي في الجينوم المضيف.',
+    halfLife: '~14 hours',
+    monitoringParameters: ['الحمل الفيروسي (HIV RNA) وتعداد CD4 دورياً', 'الكرياتينين (ارتفاع كاذب متوقع لا يعكس تضرر كلوي حقيقي)', 'وظائف الكبد خاصة مع التهاب كبد مصاحب', 'الوزن (ارتباط ببعض الزيادة الوزنية)'],
+    pregnancyCategory: 'Use with Caution',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يؤخذ مع أو بدون طعام.', 'يفصل عن مضادات الحموضة الحاوية مغنيسيوم/ألومنيوم والمكملات المعدنية بساعتين قبل أو 6 ساعات بعد.'],
+    adverseEffects: ['صداع وأرق', 'غثيان خفيف', 'ارتفاع كاذب في الكرياتينين', 'زيادة وزن (أكثر من بعض الفئات الأخرى)'],
+    adverseEffectsAr: ['صداع وأرق', 'غثيان خفيف', 'ارتفاع كاذب في الكرياتينين', 'زيادة وزن (أكثر من بعض الفئات الأخرى)'],
+    warnings: ['يُفحص عن فيروس التهاب الكبد B قبل البدء', 'نادراً: ردود فعل تحسسية جلدية/كبدية شديدة تستدعي الإيقاف الفوري'],
+    warningsAr: ['يُفحص عن فيروس التهاب الكبد B قبل البدء', 'نادراً: ردود فعل تحسسية جلدية/كبدية شديدة تستدعي الإيقاف الفوري'],
+    pearls: [
+      'عائق المقاومة الجيني العالي يجعله من أقوى خيارات مثبطات الدمج ضد السلالات غير المعالجة سابقاً.',
+      'يُنصح بتثقيف المريض جيداً حول توقيت تناوله بالنسبة لمكملات الحديد والكالسيوم الشائعة لتفادي فشل العلاج بسبب تداخل الامتصاص.'
+    ]
+  },
+  {
+    id: 'lamivudine',
+    genericName: 'Lamivudine',
+    genericNameAr: 'لاميفودين',
+    brandNames: ['Epivir', '3TC', 'إبيفير'],
+    drugClass: 'Nucleoside Reverse Transcriptase Inhibitor (NRTI)',
+    drugClassAr: 'مثبط نسخ عكسي نيوكليوزيدي (NRTI)',
+    category: 'Rx',
+    route: ['Oral (مرة أو مرتين يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-15',
+    targetSpecialties: ['infectious_diseases', 'internal_medicine', 'pharmacy'],
+    keyHighlights: [
+      'يستخدم مزدوجاً في علاج فيروس الإيدز وفيروس التهاب الكبد B المزمن بجرعات مختلفة لكل استطباب',
+      'إيقاف الدواء المفاجئ في مرضى التهاب الكبد B قد يسبب تفاقماً حاداً ومميتاً للكبد (Flare)',
+      'من أكثر مضادات الفيروسات القهقرية أماناً وتحملاً مع آثار جانبية قليلة'
+    ],
+    indications: [
+      {
+        indication: 'HIV-1 Infection (combination ART)',
+        indicationAr: 'عدوى فيروس نقص المناعة البشرية (ضمن علاج مركب)',
+        adultDose: '300 mg PO once daily or 150 mg twice daily.',
+        adultDoseAr: '300 مجم فموياً مرة يومياً أو 150 مجم مرتين يومياً.',
+        route: 'Oral'
+      },
+      {
+        indication: 'Chronic Hepatitis B',
+        indicationAr: 'التهاب الكبد B المزمن',
+        adultDose: '100 mg PO once daily (lower dose than HIV indication).',
+        adultDoseAr: '100 مجم فموياً مرة يومياً (جرعة أقل من استطباب فيروس الإيدز).',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'تخفيض الجرعة حسب CrCl (مثال: 150 مجم يومياً لـCrCl 30-49).',
+      crclBelow10: 'تخفيض كبير للجرعة (حتى 25-50 مجم يومياً) حسب البروتوكول.',
+      hemodialysis: 'جرعة مخفضة تعطى بعد الجلسة؛ يستشار بروتوكول محدد.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة عادة في القصور الكبدي.',
+    contraindications: ['فرط الحساسية المعروف للاميفودين'],
+    mechanismOfAction: 'Synthetic nucleoside analog incorporated into viral DNA by reverse transcriptase, causing chain termination.',
+    mechanismOfActionAr: 'مماثل نيوكليوزيدي اصطناعي يُدمج في الحمض النووي الفيروسي بواسطة إنزيم النسخ العكسي، فيسبب إنهاء السلسلة.',
+    halfLife: '~5-7 hours',
+    monitoringParameters: ['الحمل الفيروسي لـHIV أو HBV DNA حسب الاستطباب', 'وظائف الكبد (خاصة عند الإيقاف في مرضى التهاب الكبد B)', 'وظائف الكلى لتعديل الجرعة', 'تعداد الدم الكامل'],
+    pregnancyCategory: 'Compatible',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يؤخذ مع أو بدون طعام.'],
+    adverseEffects: ['صداع خفيف', 'غثيان', 'تعب عام', 'نادراً: حماض لبني وتضخم كبدي دهني (تأثير فئة NRTI)'],
+    adverseEffectsAr: ['صداع خفيف', 'غثيان', 'تعب عام', 'نادراً: حماض لبني وتضخم كبدي دهني (تأثير فئة NRTI)'],
+    warnings: ['تفاقم حاد خطير لالتهاب الكبد B عند الإيقاف المفاجئ؛ يراقب وظائف الكبد لأشهر بعد الإيقاف', 'ينتبه للجرعة المختلفة بين استطباب الإيدز والتهاب الكبد B'],
+    warningsAr: ['تفاقم حاد خطير لالتهاب الكبد B عند الإيقاف المفاجئ؛ يراقب وظائف الكبد لأشهر بعد الإيقاف', 'ينتبه للجرعة المختلفة بين استطباب الإيدز والتهاب الكبد B'],
+    pearls: [
+      'من أقدم وأكثر مضادات الفيروسات القهقرية أماناً؛ لا يزال ركيزة أساسية في معظم التركيبات الثلاثية.',
+      'لا يُستخدم بمفرده لعلاج فيروس الإيدز أبداً لسهولة تطور المقاومة السريعة (طفرة M184V)؛ يُجمع دائماً مع أدوية أخرى.'
+    ]
+  },
+  {
+    id: 'efavirenz',
+    genericName: 'Efavirenz',
+    genericNameAr: 'إيفافيرنز',
+    brandNames: ['Sustiva', 'ساستيفا'],
+    drugClass: 'Non-Nucleoside Reverse Transcriptase Inhibitor (NNRTI)',
+    drugClassAr: 'مثبط نسخ عكسي غير نيوكليوزيدي (NNRTI)',
+    category: 'Rx',
+    route: ['Oral (مرة واحدة قبل النوم)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-16',
+    targetSpecialties: ['infectious_diseases', 'internal_medicine', 'pharmacy'],
+    keyHighlights: [
+      'يسبب أعراضاً عصبية نفسية مميزة (أحلام غريبة، دوخة) في الأسابيع الأولى؛ يؤخذ ليلاً على معدة فارغة لتقليلها',
+      'محرض قوي لإنزيم CYP3A4؛ تفاعلات دوائية عديدة تشمل تقليل فعالية موانع الحمل الهرمونية',
+      'استُبدل في كثير من البروتوكولات الحديثة بمثبطات الدمج (مثل الدولوتيجرافير) لتحمل أفضل'
+    ],
+    indications: [
+      {
+        indication: 'HIV-1 Infection (combination ART)',
+        indicationAr: 'عدوى فيروس نقص المناعة البشرية (ضمن علاج مركب)',
+        adultDose: '600 mg PO once daily at bedtime, preferably on an empty stomach.',
+        adultDoseAr: '600 مجم فموياً مرة واحدة قبل النوم، ويُفضل على معدة فارغة.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة.',
+      crclBelow10: 'لا يلزم تعديل الجرعة (استقلاب كبدي بشكل أساسي).',
+      hemodialysis: 'لا يلزم تعديل الجرعة أو جرعة إضافية بعد الغسيل.'
+    },
+    hepaticAdjustment: 'يستخدم بحذر في القصور الكبدي الخفيف؛ يتجنب في القصور المتوسط إلى الشديد.',
+    contraindications: ['الاستخدام المصاحب مع بعض الأدوية المعتمدة على CYP3A4 بشدة (مثل بعض مضادات الصرع والحمو ergot)', 'فرط الحساسية المعروف'],
+    mechanismOfAction: 'Binds directly to reverse transcriptase, causing a conformational change that blocks RNA- and DNA-dependent DNA polymerase activity.',
+    mechanismOfActionAr: 'يرتبط مباشرة بإنزيم النسخ العكسي ويسبب تغيراً في شكله يمنع نشاط بوليميراز الحمض النووي المعتمد على الـ RNA والـ DNA.',
+    halfLife: '40-55 hours',
+    monitoringParameters: ['الحمل الفيروسي وتعداد CD4', 'الأعراض النفسية والعصبية (اكتئاب، أفكار انتحارية نادراً)', 'وظائف الكبد', 'دهون الدم'],
+    pregnancyCategory: 'Use with Caution',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['يُؤخذ على معدة فارغة ويُفضل وقت النوم لتقليل الأعراض العصبية؛ الطعام الدسم يزيد الامتصاص وقد يزيد السمّية العصبية.'],
+    adverseEffects: ['دوخة وأحلام غريبة واضطراب نوم (شائع جداً في أول 2-4 أسابيع)', 'طفح جلدي', 'اكتئاب ونادراً أفكار انتحارية', 'ارتفاع إنزيمات الكبد'],
+    adverseEffectsAr: ['دوخة وأحلام غريبة واضطراب نوم (شائع جداً في أول 2-4 أسابيع)', 'طفح جلدي', 'اكتئاب ونادراً أفكار انتحارية', 'ارتفاع إنزيمات الكبد'],
+    warnings: ['يُراقب للأعراض النفسية عن كثب خاصة في من لديهم تاريخ اكتئاب', 'يقلل فعالية حبوب منع الحمل الهرمونية؛ ينصح بوسيلة إضافية'],
+    warningsAr: ['يُراقب للأعراض النفسية عن كثب خاصة في من لديهم تاريخ اكتئاب', 'يقلل فعالية حبوب منع الحمل الهرمونية؛ ينصح بوسيلة إضافية'],
+    pearls: [
+      'ينصح المريض بأن الأعراض العصبية (دوخة، أحلام حية) تتحسن عادة تلقائياً خلال 2-4 أسابيع من الاستمرار.',
+      'يُعطى عادة مساءً قبل النوم بساعتين من الطعام لتقليل شدة الأعراض العصبية في اليوم التالي.'
+    ]
+  },
+  {
+    id: 'adalimumab',
+    genericName: 'Adalimumab',
+    genericNameAr: 'أداليموماب',
+    brandNames: ['Humira', 'هوميرا'],
+    drugClass: 'TNF-alpha Inhibitor (Biologic DMARD)',
+    drugClassAr: 'مثبط عامل نخر الورم ألفا (دواء بيولوجي معدّل لسير المرض)',
+    category: 'Rx',
+    route: ['Subcutaneous (كل أسبوعين عادة)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-17',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'يتطلب فحص إلزامي لمرض السل الكامن (PPD أو IGRA) وفيروسات الكبد B قبل البدء',
+      'يحمل تحذير صندوق أسود لزيادة خطر العدوى الخطيرة والسرطانات اللمفاوية',
+      'يُحفظ في الثلاجة؛ يُخرج 15-30 دقيقة قبل الحقن للوصول لحرارة الغرفة وتقليل ألم الحقن'
+    ],
+    indications: [
+      {
+        indication: 'Rheumatoid Arthritis / Psoriatic Arthritis / Ankylosing Spondylitis',
+        indicationAr: 'التهاب المفاصل الروماتويدي / الصدفي / التهاب الفقار اللاصق',
+        adultDose: '40 mg SC every other week (may increase to weekly if needed, usually without concurrent methotrexate).',
+        adultDoseAr: '40 مجم تحت الجلد كل أسبوعين (يمكن زيادتها لأسبوعياً عند الحاجة، عادة دون ميتوتريكسات مصاحب).',
+        route: 'Subcutaneous'
+      },
+      {
+        indication: "Crohn's Disease / Ulcerative Colitis",
+        indicationAr: 'داء كرون / التهاب القولون التقرحي',
+        adultDose: 'Induction 160 mg SC week 0, 80 mg week 2, then 40 mg every other week maintenance.',
+        adultDoseAr: 'جرعة بدء 160 مجم تحت الجلد في الأسبوع صفر، 80 مجم في الأسبوع الثاني، ثم 40 مجم كل أسبوعين للمداومة.',
+        route: 'Subcutaneous'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا توجد بيانات تستدعي تعديل الجرعة الروتيني.',
+      crclBelow10: 'بيانات محدودة؛ يستخدم بحذر مع مراقبة سريرية.',
+      hemodialysis: 'لا توجد بيانات كافية؛ يستخدم بحذر.'
+    },
+    hepaticAdjustment: 'لا توجد توصية تعديل جرعة محددة؛ يراقب وظائف الكبد.',
+    contraindications: ['عدوى نشطة شديدة (بما فيها السل غير المعالج)', 'قصور قلب شديد غير معوض (درجة NYHA III/IV بجرعات عالية)', 'فرط الحساسية المعروف'],
+    blackBoxWarning: 'Increased risk of serious infections (including tuberculosis reactivation, invasive fungal infections) and malignancy, including lymphoma, especially in children/adolescents.',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: زيادة خطر العدوى الخطيرة (بما فيها إعادة تنشيط السل والعدوى الفطرية الغازية) والأورام الخبيثة بما فيها الليمفوما، خاصة في الأطفال والمراهقين.',
+    mechanismOfAction: 'Fully human monoclonal antibody that binds specifically to TNF-alpha, blocking its interaction with p55 and p75 cell surface receptors.',
+    mechanismOfActionAr: 'جسم مضاد وحيد النسيلة بشري بالكامل يرتبط بشكل نوعي بعامل نخر الورم ألفا، فيمنع تفاعله مع مستقبلات الخلايا p55 وp75.',
+    halfLife: '~14 days',
+    monitoringParameters: ['فحص السل الكامن قبل البدء وسنوياً أثناء العلاج', 'فحص التهاب الكبد B/C قبل البدء', 'علامات العدوى (حمى، أعراض تنفسية)', 'تعداد الدم الكامل دورياً'],
+    pregnancyCategory: 'Use with Caution',
+    lactationSafety: 'Limited Data',
+    foodInteractions: ['غير منطبق (حقن تحت الجلد).'],
+    adverseEffects: ['تفاعل مكان الحقن (احمرار، ألم شائع)', 'زيادة خطر العدوى التنفسية العلوية', 'صداع', 'طفح جلدي'],
+    adverseEffectsAr: ['تفاعل مكان الحقن (احمرار، ألم شائع)', 'زيادة خطر العدوى التنفسية العلوية', 'صداع', 'طفح جلدي'],
+    warnings: ['يُوقف مؤقتاً عند حدوث عدوى نشطة حتى السيطرة عليها', 'يُجنّب إعطاء اللقاحات الحية أثناء العلاج'],
+    warningsAr: ['يُوقف مؤقتاً عند حدوث عدوى نشطة حتى السيطرة عليها', 'يُجنّب إعطاء اللقاحات الحية أثناء العلاج'],
+    pearls: [
+      'يُحدّث جدول اللقاحات قبل البدء بالعلاج، فاللقاحات الحية تصبح ممنوعة بعد البدء.',
+      'توجد نسخ حيوية مشابهة (Biosimilars) معتمدة بأسعار أقل وفعالية مكافئة.'
+    ]
+  },
+  {
+    id: 'etanercept',
+    genericName: 'Etanercept',
+    genericNameAr: 'إيتانرسبت',
+    brandNames: ['Enbrel', 'إنبريل'],
+    drugClass: 'TNF-alpha Inhibitor (Biologic DMARD, Fusion Protein)',
+    drugClassAr: 'مثبط عامل نخر الورم ألفا (بروتين اندماجي بيولوجي)',
+    category: 'Rx',
+    route: ['Subcutaneous (مرة أسبوعياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-18',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'بروتين اندماجي مستقبلي وليس جسماً مضاداً كاملاً مثل بقية فئة مثبطات TNF',
+      'نفس تحذيرات العدوى الخطيرة وإعادة تنشيط السل لبقية فئة مثبطات TNF',
+      'نصف عمر أقصر نسبياً يسمح بزوال التأثير المناعي أسرع عند الإيقاف قبل الجراحات'
+    ],
+    indications: [
+      {
+        indication: 'Rheumatoid Arthritis / Psoriatic Arthritis / Ankylosing Spondylitis / Plaque Psoriasis',
+        indicationAr: 'التهاب المفاصل الروماتويدي / الصدفي / التهاب الفقار اللاصق / الصدفية اللويحية',
+        adultDose: '50 mg SC once weekly (or 25 mg twice weekly).',
+        adultDoseAr: '50 مجم تحت الجلد مرة أسبوعياً (أو 25 مجم مرتين أسبوعياً).',
+        route: 'Subcutaneous'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا توجد بيانات تستدعي تعديل روتيني.',
+      crclBelow10: 'بيانات محدودة؛ يستخدم بحذر.',
+      hemodialysis: 'بيانات محدودة؛ يستخدم بحذر تحت إشراف متخصص.'
+    },
+    hepaticAdjustment: 'لا توجد توصية تعديل جرعة محددة.',
+    contraindications: ['عدوى نشطة شديدة أو إنتان', 'فرط الحساسية المعروف لإيتانرسبت أو مكونات التركيبة'],
+    blackBoxWarning: 'Increased risk of serious infections (including tuberculosis reactivation, invasive fungal infections) and malignancy, including lymphoma, especially in children/adolescents.',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: زيادة خطر العدوى الخطيرة (بما فيها إعادة تنشيط السل والعدوى الفطرية الغازية) والأورام الخبيثة بما فيها الليمفوما، خاصة في الأطفال والمراهقين.',
+    mechanismOfAction: 'Fusion protein combining TNF receptor with human IgG1 Fc portion, acting as a soluble decoy receptor that binds and neutralizes TNF-alpha.',
+    mechanismOfActionAr: 'بروتين اندماجي يجمع مستقبل TNF مع جزء Fc من IgG1 البشري، ويعمل كمستقبل خادع قابل للذوبان يرتبط بعامل نخر الورم ألفا ويحيّده.',
+    halfLife: '~4 days',
+    monitoringParameters: ['فحص السل الكامن قبل البدء', 'فحص التهاب الكبد B قبل البدء', 'علامات العدوى بانتظام', 'تعداد الدم الكامل دورياً'],
+    pregnancyCategory: 'Use with Caution',
+    lactationSafety: 'Limited Data',
+    foodInteractions: ['غير منطبق (حقن تحت الجلد).'],
+    adverseEffects: ['تفاعل مكان الحقن (شائع جداً)', 'عدوى تنفسية علوية', 'صداع', 'نادراً: تفاقم قصور القلب'],
+    adverseEffectsAr: ['تفاعل مكان الحقن (شائع جداً)', 'عدوى تنفسية علوية', 'صداع', 'نادراً: تفاقم قصور القلب'],
+    warnings: ['يوقف عند ظهور عدوى خطيرة حتى السيطرة عليها', 'يتجنب إعطاء اللقاحات الحية أثناء العلاج'],
+    warningsAr: ['يوقف عند ظهور عدوى خطيرة حتى السيطرة عليها', 'يتجنب إعطاء اللقاحات الحية أثناء العلاج'],
+    pearls: [
+      'يُفضل تدوير مكان الحقن (بطن، فخذ، ذراع) لتقليل تفاعلات موضع الحقن المتكررة.',
+      'عادة لا يُجمع مع مثبطات TNF أخرى أو أدوية بيولوجية أخرى في نفس الوقت لزيادة خطر العدوى الشديدة.'
+    ]
+  },
+  {
+    id: 'alendronate',
+    genericName: 'Alendronate',
+    genericNameAr: 'أليندرونات',
+    brandNames: ['Fosamax', 'فوساماكس'],
+    drugClass: 'Bisphosphonate (Bone Resorption Inhibitor)',
+    drugClassAr: 'ثنائي الفوسفونات (مثبط ارتشاف العظم)',
+    category: 'Rx',
+    route: ['Oral (مرة أسبوعياً أو يومياً)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-19',
+    targetSpecialties: ['internal_medicine', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'تعليمات تناول صارمة جداً: يؤخذ صباحاً على معدة فارغة بكوب ماء كامل والبقاء منتصباً 30 دقيقة دون طعام أو استلقاء',
+      'التهاب المريء وتقرحه من أشهر الآثار الجانبية المرتبطة بسوء الالتزام بتعليمات التناول',
+      'خطر نادر لكن خطير لنخر عظم الفك وكسور الفخذ اللانمطية مع الاستخدام طويل الأمد'
+    ],
+    indications: [
+      {
+        indication: 'Osteoporosis (Postmenopausal / Male / Glucocorticoid-induced)',
+        indicationAr: 'هشاشة العظام (بعد انقطاع الطمث / عند الرجال / الناتجة عن الكورتيزون)',
+        adultDose: '70 mg PO once weekly or 10 mg PO once daily.',
+        adultDoseAr: '70 مجم فموياً مرة أسبوعياً أو 10 مجم فموياً مرة يومياً.',
+        route: 'Oral'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة (CrCl ≥ 35 مل/دقيقة).',
+      crcl10to50: 'لا يوصى به إذا كان CrCl أقل من 35 مل/دقيقة.',
+      crclBelow10: 'غير موصى به؛ لا توجد بيانات كافية.',
+      hemodialysis: 'غير موصى به.'
+    },
+    hepaticAdjustment: 'لا يلزم تعديل الجرعة في القصور الكبدي.',
+    contraindications: ['اضطرابات المريء (تضيق، عدم القدرة على الوقوف/الجلوس منتصباً 30 دقيقة)', 'نقص كالسيوم الدم غير المصحح', 'قصور كلوي شديد (CrCl < 35)', 'فرط الحساسية المعروف'],
+    mechanismOfAction: 'Nitrogen-containing bisphosphonate that inhibits osteoclast-mediated bone resorption by interfering with the mevalonate pathway.',
+    mechanismOfActionAr: 'ثنائي فوسفونات نيتروجيني يثبط ارتشاف العظم بواسطة الخلايا الآكلة للعظم عن طريق التدخل في مسار الميفالونات.',
+    halfLife: '~10 years (sequestered in bone matrix)',
+    monitoringParameters: ['كثافة العظام (DEXA scan) كل 1-2 سنة', 'مستوى الكالسيوم وفيتامين D قبل البدء وأثناء العلاج', 'وظائف الكلى', 'فحص الأسنان قبل بدء العلاج طويل الأمد'],
+    pregnancyCategory: 'C',
+    lactationSafety: 'Limited Data',
+    foodInteractions: [
+      'يؤخذ صباحاً فور الاستيقاظ على معدة فارغة تماماً بكوب ماء كامل (200-240 مل) فقط.',
+      'يُمنع تناول أي طعام أو شراب أو دواء آخر (بما فيها الكالسيوم) لمدة 30 دقيقة على الأقل بعده.',
+      'يُحظر الاستلقاء لمدة 30 دقيقة بعد تناوله لتقليل خطر التهيج المريئي.'
+    ],
+    adverseEffects: ['التهاب المريء وحرقة (خاصة مع سوء الالتزام بالتعليمات)', 'آلام عضلية وعظمية', 'نادراً: نخر عظم الفك', 'نادراً: كسور الفخذ اللانمطية مع الاستخدام طويل الأمد'],
+    adverseEffectsAr: ['التهاب المريء وحرقة (خاصة مع سوء الالتزام بالتعليمات)', 'آلام عضلية وعظمية', 'نادراً: نخر عظم الفك', 'نادراً: كسور الفخذ اللانمطية مع الاستخدام طويل الأمد'],
+    warnings: ['يُنصح بإجراء فحص أسنان شامل قبل بدء العلاج طويل الأمد', 'يُنظر في "عطلة علاجية" (Drug Holiday) بعد 3-5 سنوات من الاستخدام المستمر حسب خطر الكسور'],
+    warningsAr: ['يُنصح بإجراء فحص أسنان شامل قبل بدء العلاج طويل الأمد', 'يُنظر في "عطلة علاجية" (Drug Holiday) بعد 3-5 سنوات من الاستخدام المستمر حسب خطر الكسور'],
+    pearls: [
+      'الالتزام الدقيق بتعليمات التناول هو العامل الأهم في تجنب الأعراض الجانبية الهضمية وضمان الامتصاص (الامتصاص الفموي أصلاً ضعيف جداً أقل من 1%).',
+      'يُصحح نقص فيتامين D وكالسيوم الدم قبل البدء بالعلاج لتجنب تفاقم نقص كالسيوم الدم.'
+    ]
+  },
+  {
+    id: 'denosumab',
+    genericName: 'Denosumab',
+    genericNameAr: 'دينوسوماب',
+    brandNames: ['Prolia', 'Xgeva', 'بروليا', 'إكسجيفا'],
+    drugClass: 'RANKL Inhibitor (Monoclonal Antibody, Bone Resorption Inhibitor)',
+    drugClassAr: 'مثبط RANKL (جسم مضاد وحيد النسيلة، مثبط ارتشاف العظم)',
+    category: 'Rx',
+    route: ['Subcutaneous (كل 6 أشهر أو شهرياً حسب الاستطباب)'],
+    isFeaturedToday: false,
+    dateFeatured: '2025-01-20',
+    targetSpecialties: ['internal_medicine', 'oncology', 'pharmacy', 'nursing'],
+    keyHighlights: [
+      'إيقافه بدون علاج بديل (خاصة بيسفوسفونات) يسبب ارتداداً سريعاً وخطيراً في فقدان كثافة العظم وخطر كسور فقرية متعددة',
+      'خطر نقص كالسيوم الدم الشديد مرتفع خاصة في القصور الكلوي؛ يصحح نقص الكالسيوم وفيتامين D قبل البدء',
+      'تركيزان مختلفان لاستطبابين مختلفين: Prolia لهشاشة العظام وXgeva (جرعة أعلى) للأورام العظمية'
+    ],
+    indications: [
+      {
+        indication: 'Osteoporosis (Postmenopausal women / Men at high fracture risk)',
+        indicationAr: 'هشاشة العظام (النساء بعد انقطاع الطمث / الرجال عالي خطر الكسر)',
+        adultDose: '60 mg SC once every 6 months (Prolia).',
+        adultDoseAr: '60 مجم تحت الجلد مرة كل 6 أشهر (Prolia).',
+        route: 'Subcutaneous'
+      },
+      {
+        indication: 'Prevention of Skeletal-Related Events in Bone Metastases (Xgeva)',
+        indicationAr: 'الوقاية من المضاعفات العظمية في النقائل العظمية للأورام (Xgeva)',
+        adultDose: '120 mg SC once every 4 weeks.',
+        adultDoseAr: '120 مجم تحت الجلد مرة كل 4 أسابيع.',
+        route: 'Subcutaneous'
+      }
+    ],
+    renalAdjustment: {
+      crclAbove50: 'لا يلزم تعديل الجرعة.',
+      crcl10to50: 'لا يلزم تعديل الجرعة لكن يراقب الكالسيوم عن كثب (خطر نقص كالسيوم أعلى).',
+      crclBelow10: 'خطر مرتفع جداً لنقص كالسيوم الدم الشديد؛ يراقب الكالسيوم بتكرار أكبر.',
+      hemodialysis: 'خطر مرتفع لنقص كالسيوم الدم الشديد؛ يستخدم تحت إشراف دقيق مع تصحيح الكالسيوم.'
+    },
+    hepaticAdjustment: 'لا توجد توصية تعديل جرعة محددة؛ غير مستقلب كبدياً (جسم مضاد).',
+    contraindications: ['نقص كالسيوم الدم غير المصحح', 'فرط الحساسية المعروف للدينوسوماب', 'الحمل'],
+    blackBoxWarning: 'Severe hypocalcemia, including fatal cases, especially in patients with advanced chronic kidney disease (including those on dialysis).',
+    blackBoxWarningAr: 'تحذير الصندوق الأسود: نقص كالسيوم دم شديد قد يكون مميتاً، خاصة في مرضى القصور الكلوي المزمن المتقدم (بمن فيهم مرضى الغسيل الكلوي).',
+    mechanismOfAction: 'Fully human monoclonal antibody that binds RANKL, preventing osteoclast formation, function, and survival, thereby decreasing bone resorption.',
+    mechanismOfActionAr: 'جسم مضاد وحيد النسيلة بشري بالكامل يرتبط بـRANKL، فيمنع تكوّن ووظيفة وبقاء الخلايا الآكلة للعظم، مما يقلل ارتشاف العظم.',
+    halfLife: '~25-26 days',
+    monitoringParameters: ['مستوى الكالسيوم في الدم قبل كل جرعة (خاصة مع القصور الكلوي)', 'مستوى فيتامين D', 'كثافة العظام (DEXA)', 'فحص الأسنان دورياً (خطر نخر عظم الفك)'],
+    pregnancyCategory: 'Contraindicated',
+    lactationSafety: 'Contraindicated',
+    foodInteractions: ['غير منطبق (حقن تحت الجلد)؛ يُنصح بمكملات الكالسيوم وفيتامين D اليومية أثناء العلاج.'],
+    adverseEffects: ['نقص كالسيوم الدم (قد يكون شديداً)', 'آلام عضلية هيكلية', 'عدوى الجلد (التهاب النسيج الخلوي)', 'نادراً: نخر عظم الفك وكسور الفخذ اللانمطية'],
+    adverseEffectsAr: ['نقص كالسيوم الدم (قد يكون شديداً)', 'آلام عضلية هيكلية', 'عدوى الجلد (التهاب النسيج الخلوي)', 'نادراً: نخر عظم الفك وكسور الفخذ اللانمطية'],
+    warnings: ['لا يُوقف دون الانتقال فوراً لعلاج بديل (عادة بيسفوسفونات) لتفادي ارتداد فقدان العظم وكسور الفقرات المتعددة', 'يصحح نقص كالسيوم الدم وفيتامين D قبل كل جرعة'],
+    warningsAr: ['لا يُوقف دون الانتقال فوراً لعلاج بديل (عادة بيسفوسفونات) لتفادي ارتداد فقدان العظم وكسور الفقرات المتعددة', 'يصحح نقص كالسيوم الدم وفيتامين D قبل كل جرعة'],
+    pearls: [
+      'على عكس البيسفوسفونات، تأثيره قابل للعكس تماماً عند الإيقاف، وهذا بالتحديد سبب خطورة إيقافه المفاجئ دون بديل.',
+      'يُعطى عادة في العيادة بواسطة الطاقم الطبي وليس ذاتياً من قبل المريض، لضمان الالتزام بالجدول الزمني الصارم كل 6 أشهر.'
+    ]
+  },];
 
 export const INITIAL_INTERACTIONS: DrugInteraction[] = [
   {
