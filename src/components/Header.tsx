@@ -13,6 +13,7 @@ import { MedicalSpecialty, UserSubscription } from '../types';
 import { SPECIALTY_LABELS, calculateTrialDaysRemaining } from '../utils/storage';
 import officialLogo from '../assets/images/official_logo_1787610933915.jpg';
 import { Language, translations } from '../utils/i18n';
+import { NotificationBell } from './NotificationBell';
 
 interface HeaderProps {
   activeTab: string;
@@ -24,7 +25,7 @@ interface HeaderProps {
   unreadAlertCount: number;
   lang: Language;
   onToggleLang: () => void;
-  onOpenApkModal: () => void;
+  onOpenInstallModal: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -36,7 +37,7 @@ export const Header: React.FC<HeaderProps> = ({
   unreadAlertCount,
   lang,
   onToggleLang,
-  onOpenApkModal
+  onOpenInstallModal
 }) => {
   const [isSpecialtyMenuOpen, setIsSpecialtyMenuOpen] = useState(false);
   const trialDays = calculateTrialDaysRemaining(userState.trialEndsDate);
@@ -56,14 +57,14 @@ export const Header: React.FC<HeaderProps> = ({
     <header className="sticky top-0 z-40 w-full bg-[#0b1329] text-white shadow-xl border-b border-slate-800">
       {/* German Engineering Micro Precision Accent */}
       <div className="german-flag-trim w-full shadow-xs" />
-      
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        
+
+      <div className="mx-auto flex min-h-16 max-w-7xl flex-wrap items-center justify-between gap-y-2 px-4 sm:px-6 lg:px-8 py-2">
+
         {/* Zone 1: Brand Title with Official Logo */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 min-w-0">
           <button
             onClick={() => setActiveTab('daily')}
-            className="flex items-center gap-2.5 text-right cursor-pointer group"
+            className="flex items-center gap-2.5 text-right cursor-pointer group min-w-0"
           >
             {/* Official Tree Logo Container */}
             <div className="relative h-11 w-11 rounded-xl overflow-hidden shadow-lg border border-slate-700/80 bg-white p-0.5 ring-2 ring-blue-500/20 group-hover:ring-blue-400/50 transition-all flex items-center justify-center shrink-0">
@@ -74,17 +75,17 @@ export const Header: React.FC<HeaderProps> = ({
                 referrerPolicy="no-referrer"
               />
             </div>
-            
-            <div className="flex flex-col text-right" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
-              <div className="flex items-center gap-1.5">
+
+            <div className="flex flex-col text-right min-w-0" dir={lang === 'ar' ? 'rtl' : 'ltr'}>
+              <div className="flex items-center gap-1.5 min-w-0">
                 <span className="font-black tracking-tight text-lg sm:text-xl text-white group-hover:text-blue-400 transition-colors whitespace-nowrap drop-shadow-sm">
                   pharma Oasis
                 </span>
-                <span className="text-amber-400 font-extrabold text-[10px] uppercase px-1.5 py-0.2 bg-amber-400/10 border border-amber-400/30 rounded">
+                <span className="hidden xs:inline text-amber-400 font-extrabold text-[10px] uppercase px-1.5 py-0.2 bg-amber-400/10 border border-amber-400/30 rounded shrink-0">
                   Germans EG
                 </span>
               </div>
-              <span className="text-slate-400 font-medium text-[11px] -mt-0.5">
+              <span className="hidden sm:block text-slate-400 font-medium text-[11px] -mt-0.5 truncate">
                 {t.appSubtitle}
               </span>
             </div>
@@ -116,9 +117,9 @@ export const Header: React.FC<HeaderProps> = ({
           })}
         </nav>
 
-        {/* Zone 3: Primary Actions (Language Toggle, Standalone APK, Specialty Filter & Subscription) */}
-        <div className="flex items-center gap-2">
-          
+        {/* Zone 3: Primary Actions (Language Toggle, Notifications, Install, Specialty Filter & Subscription) */}
+        <div className="flex items-center gap-1.5 sm:gap-2 flex-wrap justify-end">
+
           {/* Language Switcher Button (عربي / English) */}
           <button
             onClick={onToggleLang}
@@ -129,14 +130,17 @@ export const Header: React.FC<HeaderProps> = ({
             <span className="font-mono text-[11px]">{t.switchLang}</span>
           </button>
 
-          {/* Standalone Android App (APK / PWA) Button */}
+          {/* Notification permission indicator (web only; hidden on native) */}
+          <NotificationBell lang={lang} />
+
+          {/* Install App Button (real PWA install flow) */}
           <button
-            onClick={onOpenApkModal}
+            onClick={onOpenInstallModal}
             className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-bold rounded-lg border border-blue-500/40 bg-blue-950/60 text-blue-300 hover:bg-blue-900/80 transition-all whitespace-nowrap shadow-xs cursor-pointer"
-            title="تثبيت التطبيق على جوال أندرويد ليعمل بدون متصفح"
+            title={lang === 'ar' ? 'تثبيت التطبيق ليعمل بدون متصفح' : 'Install the app to run without a browser'}
           >
             <Smartphone className="h-3.5 w-3.5 text-blue-400" />
-            <span className="font-semibold text-[11px]">APK / App</span>
+            <span className="font-semibold text-[11px]">{lang === 'ar' ? 'تثبيت التطبيق' : 'Install App'}</span>
           </button>
 
           {/* Specialty Selector Dropdown */}

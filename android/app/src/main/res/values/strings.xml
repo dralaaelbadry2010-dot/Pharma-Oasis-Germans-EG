@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pharma Oasis</string>
+    <string name="title_activity_main">Pharma Oasis</string>
+    <string name="package_name">com.pharmaoasisgermans.app</string>
+    <string name="custom_url_scheme">com.pharmaoasisgermans.app</string>
+</resources>

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import {
   Building2,
   Globe,
@@ -19,7 +19,8 @@ import { DailyCaseQuiz } from './components/DailyCaseQuiz';
 import { SubscriptionModal } from './components/SubscriptionModal';
 import { DrugDetailModal } from './components/DrugDetailModal';
 import { MobileNavigation } from './components/MobileNavigation';
-import { ApkDownloadModal } from './components/ApkDownloadModal';
+import { InstallAppModal } from './components/InstallAppModal';
+import { ClinicalDisclaimer } from './components/ClinicalDisclaimer';
 
 import { INITIAL_DRUGS, INITIAL_INTERACTIONS } from './data/drugsData';
 import { INITIAL_ALERTS } from './data/alertsData';
@@ -33,6 +34,8 @@ import {
 import { Drug, UserSubscription, MedicalSpecialty } from './types';
 import { Language, translations } from './utils/i18n';
 import officialLogo from './assets/images/official_logo_1787610933915.jpg';
+import { getFeaturedDrug, toDateKey } from './utils/dailyFeature';
+import { scheduleNativeDailyNotifications, notifyIfFeaturedDrugChanged } from './utils/dailyDrugNotifications';
 
 export default function App() {
   const [userState, setUserState] = useState<UserSubscription>(loadUserState);
@@ -46,7 +49,7 @@ export default function App() {
 
   // Modals & Cross-linking states
   const [isSubscriptionModalOpen, setIsSubscriptionModalOpen] = useState(false);
-  const [isApkModalOpen, setIsApkModalOpen] = useState(false);
+  const [isInstallModalOpen, setIsInstallModalOpen] = useState(false);
   const [selectedDrugForModal, setSelectedDrugForModal] = useState<Drug | null>(null);
   const [interactionInitialDrugs, setInteractionInitialDrugs] = useState<string[]>(['semaglutide', 'empagliflozin']);
   const [calculatorInitialDrug, setCalculatorInitialDrug] = useState<Drug | null>(null);
@@ -64,8 +67,25 @@ export default function App() {
     document.documentElement.lang = lang;
   }, [lang]);
 
-  // Featured drug of the day
-  const featuredDrug = allDrugs.find(d => d.isFeaturedToday) || allDrugs[0];
+  // Featured drug of the day — rotates by real calendar date (see
+  // utils/dailyFeature.ts); refresh the key every 60s so it flips over
+  // correctly if the app is left open across midnight.
+  const [todayKey, setTodayKey] = useState(() => toDateKey(new Date()));
+  useEffect(() => {
+    const interval = setInterval(() => setTodayKey(toDateKey(new Date())), 60_000);
+    return () => clearInterval(interval);
+  }, []);
+  const featuredDrug = useMemo(() => getFeaturedDrug(allDrugs) ?? allDrugs[0], [allDrugs, todayKey]);
+
+  // Schedule native (Android/iOS) notifications for the next few weeks.
+  useEffect(() => {
+    scheduleNativeDailyNotifications(allDrugs, lang);
+  }, [allDrugs, lang]);
+
+  // Fire a web notification if the featured drug changed since last visit.
+  useEffect(() => {
+    notifyIfFeaturedDrugChanged(featuredDrug, lang);
+  }, [featuredDrug, lang]);
 
   // Specialty handler
   const handleUpdateSpecialty = (specialty: MedicalSpecialty) => {
@@ -140,8 +160,13 @@ export default function App() {
         unreadAlertCount={unreadAlertCount}
         lang={lang}
         onToggleLang={toggleLanguage}
-        onOpenApkModal={() => setIsApkModalOpen(true)}
+        onOpenInstallModal={() => setIsInstallModalOpen(true)}
       />
+
+      {/* Clinical content disclaimer — the drug/interaction/dosage data is
+          AI-drafted and has not yet been reviewed/signed off by a licensed
+          clinical pharmacist. */}
+      <ClinicalDisclaimer lang={lang} />
 
       {/* 2. Top Global High-Density Announcement Bar */}
       <div className="bg-white border-b border-slate-200 px-4 sm:px-6 py-2 text-xs shadow-xs">
@@ -163,11 +188,11 @@ export default function App() {
             <span className="text-[11px] text-slate-500 font-medium">{t.dollarPerMonth}</span>
             
             <button
-              onClick={() => setIsApkModalOpen(true)}
+              onClick={() => setIsInstallModalOpen(true)}
               className="inline-flex items-center gap-1 text-[11px] font-bold text-blue-700 hover:text-blue-900 bg-blue-50 px-2 py-0.5 rounded border border-blue-200 cursor-pointer"
             >
               <Smartphone className="h-3 w-3 text-blue-600" />
-              <span>{lang === 'ar' ? 'تشغيل كتطبيق جوال (APK)' : 'Install as Standalone App'}</span>
+              <span>{lang === 'ar' ? 'تثبيت التطبيق' : 'Install App'}</span>
             </button>
           </div>
         </div>
@@ -359,10 +384,10 @@ export default function App() {
         onOpenCalculators={handleOpenCalculatorsFor}
       />
 
-      {/* 8. Standalone APK / PWA Mobile Modal */}
-      <ApkDownloadModal
-        isOpen={isApkModalOpen}
-        onClose={() => setIsApkModalOpen(false)}
+      {/* 8. Install App Modal (real PWA install flow) */}
+      <InstallAppModal
+        isOpen={isInstallModalOpen}
+        onClose={() => setIsInstallModalOpen(false)}
         lang={lang}
       />
 

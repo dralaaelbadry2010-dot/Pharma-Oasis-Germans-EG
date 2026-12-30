@@ -1,8 +1,21 @@
 node_modules/
 build/
 dist/
+dist-preview/
 coverage/
 .DS_Store
 *.log
 .env*
 !.env.example
+
+# Capacitor native build artifacts (keep the native projects themselves committed)
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+ios/App/Pods/
+ios/App/App/public/
+ios/App/*.xcworkspace/xcuserdata/
+ios/App/*.xcodeproj/xcuserdata/
+ios/App/*.xcodeproj/project.xcworkspace/xcuserdata/

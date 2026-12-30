@@ -17,6 +17,7 @@ import {
   Check
 } from 'lucide-react';
 import { Drug, DrugInteraction, InteractionSeverity } from '../types';
+import { ClinicalDisclaimer } from './ClinicalDisclaimer';
 
 interface InteractionCheckerProps {
   allDrugs: Drug[];
@@ -173,6 +174,9 @@ ${detectedInteractions.map((inter, idx) => `
             <p className="text-xs sm:text-sm text-slate-500 mt-1">
               أضف دواءين أو أكثر للتحقق من التداخلات الحركية (CYP450) والتأثيرات السمية وإجراءات التعديل.
             </p>
+            <div className="mt-2">
+              <ClinicalDisclaimer lang="ar" variant="badge" />
+            </div>
           </div>
 
           {selectedDrugIds.length > 0 && (

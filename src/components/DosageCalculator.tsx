@@ -14,6 +14,7 @@ import {
   Pill
 } from 'lucide-react';
 import { Drug } from '../types';
+import { ClinicalDisclaimer } from './ClinicalDisclaimer';
 
 interface DosageCalculatorProps {
   allDrugs: Drug[];
@@ -138,6 +139,9 @@ export const DosageCalculator: React.FC<DosageCalculatorProps> = ({
             <p className="text-xs sm:text-sm text-slate-500 mt-1">
               معايرة الجرعات وفق أحدث الإرشادات السريرية ومعايير السلامة الدوائية العالمية.
             </p>
+            <div className="mt-2">
+              <ClinicalDisclaimer lang="ar" variant="badge" />
+            </div>
           </div>
         </div>
 

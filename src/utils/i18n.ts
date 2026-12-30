@@ -128,6 +128,15 @@ export interface Translations {
   firstMonthFree: string;
   dollarPerMonth: string;
   subscribeNow: string;
+
+  // Clinical disclaimer
+  clinicalDisclaimerTitle: string;
+  clinicalDisclaimerBody: string;
+  clinicalDisclaimerBadge: string;
+
+  // Notifications
+  enableNotifications: string;
+  notificationsOn: string;
 }
 
 export const translations: Record<Language, Translations> = {
@@ -256,7 +265,16 @@ export const translations: Record<Language, Translations> = {
     monthlyPlanTitle: 'النشرة السريرية اليومية والاشتراك المهني المعتمد',
     firstMonthFree: 'الشهر الأول مجاناً 100% بالكامل',
     dollarPerMonth: 'ثم 1.00 دولار أمريكي فقط شهرياً',
-    subscribeNow: 'تأكيد الاشتراك وتفعيل الإشعارات'
+    subscribeNow: 'تأكيد الاشتراك وتفعيل الإشعارات',
+
+    // Clinical disclaimer
+    clinicalDisclaimerTitle: 'قيد المراجعة الإكلينيكية',
+    clinicalDisclaimerBody: 'المحتوى الطبي في هذا التطبيق (الجرعات، التفاعلات، التحذيرات) تم إعداده بمساعدة الذكاء الاصطناعي ولم يخضع بعد لمراجعة واعتماد نهائي من صيدلي إكلينيكي مرخّص. يُرجى التحقق من أي قرار سريري من مصدر رسمي معتمد قبل الاعتماد عليه في رعاية المرضى.',
+    clinicalDisclaimerBadge: 'قيد المراجعة الإكلينيكية - راجع المصادر الرسمية',
+
+    // Notifications
+    enableNotifications: 'تفعيل التنبيهات',
+    notificationsOn: 'التنبيهات مفعّلة'
   },
   en: {
     appName: 'pharma Oasis',
@@ -383,6 +401,15 @@ export const translations: Record<Language, Translations> = {
     monthlyPlanTitle: 'Daily Clinical Digest & Professional Subscription',
     firstMonthFree: 'First Month 100% Free Trial',
     dollarPerMonth: 'Then Only $1.00 USD / month',
-    subscribeNow: 'Confirm Subscription & Enable Updates'
+    subscribeNow: 'Confirm Subscription & Enable Updates',
+
+    // Clinical disclaimer
+    clinicalDisclaimerTitle: 'Under Clinical Review',
+    clinicalDisclaimerBody: 'The clinical content in this app (dosing, interactions, warnings) was drafted with AI assistance and has not yet completed final review and sign-off by a licensed clinical pharmacist. Please verify any clinical decision against an approved official source before relying on it in patient care.',
+    clinicalDisclaimerBadge: 'Under Clinical Review - verify against official sources',
+
+    // Notifications
+    enableNotifications: 'Enable Notifications',
+    notificationsOn: 'Notifications On'
   }
 };

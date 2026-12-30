@@ -18,6 +18,7 @@ import {
   CheckCircle2
 } from 'lucide-react';
 import { Drug, UserSubscription } from '../types';
+import { ClinicalDisclaimer } from './ClinicalDisclaimer';
 
 interface DrugDetailModalProps {
   drug: Drug | null;
@@ -67,6 +68,9 @@ export const DrugDetailModal: React.FC<DrugDetailModalProps> = ({
                 </span>
               </div>
               <span className="text-xs text-slate-500 font-medium">{drug.drugClassAr} • {drug.drugClass}</span>
+              <div className="mt-1">
+                <ClinicalDisclaimer lang="ar" variant="badge" />
+              </div>
             </div>
           </div>
 
